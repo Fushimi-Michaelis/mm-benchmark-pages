@@ -1,0 +1,2080 @@
+{
+  "model_version": "efd52cfa99f21034033b8aac8777a8fcbbded71d1c8f2fba406d6cbfab3e8fdb",
+  "seed": 0,
+  "episode": 0,
+  "scene": "kitchen",
+  "compiled_scene_only": {
+    "bodies": 347,
+    "joints": 15,
+    "contact_geoms": 1578,
+    "surveyed": 99,
+    "unmapped": 1479
+  },
+  "newton_partial_scene": {
+    "source_sha256": "2c85dfaa344bfaa336d3dae6a3afbba2f8f5cb92846eee4515bf434a7fc13887",
+    "versions": {
+      "newton": "1.7.0",
+      "newton-usd-schemas": "0.8.0",
+      "usd-core": "26.8",
+      "mujoco": "3.16.0",
+      "mujoco-warp": "3.16.0",
+      "warp-lang": "1.18.0"
+    },
+    "api": "newton.ModelBuilder.add_usd",
+    "body_count": 4,
+    "joint_count": 4,
+    "shape_count": 99,
+    "parsed_keys": [
+      "actuator_count",
+      "collapse_results",
+      "duration",
+      "fps",
+      "linear_unit",
+      "mass_unit",
+      "max_solver_iterations",
+      "particle_scene_path",
+      "path_body_map",
+      "path_body_relative_transform",
+      "path_joint_map",
+      "path_particle_map",
+      "path_shape_map",
+      "path_shape_scale",
+      "physics_dt",
+      "physics_scene_path",
+      "scene_attributes",
+      "schema_attrs",
+      "up_axis"
+    ],
+    "step": {
+      "solver": "Newton SolverMuJoCo CPU",
+      "step_s": 0.001,
+      "scope": "registered rigid shapes only",
+      "finite_body_q": true
+    }
+  },
+  "independent_usd": {
+    "source_map_sha256": "9a4f502fa38413b2124d226170c1bc7547c3d33e5f50c318dde80fc49b05ba83",
+    "stage_sha256": "4bed4bcc39211536b93e091257bd7d932f26474720c80707937eff6189569711",
+    "meters_per_unit": 1.0,
+    "up_axis": "Z",
+    "raw_actor_aabb_errors_m": {},
+    "corrected_ue_world_transforms": [],
+    "unmapped_ue_components": [],
+    "relocated_open": true
+  },
+  "continuous_task_pending": [
+    "GPU 刚体的任务 4-1 预静置",
+    "D3 双手端托盘、定向倾倒",
+    "机器人连续抓持柜门",
+    "厨房其他柜体和电器的逐件碰撞复核"
+  ],
+  "reset_and_step": {
+    "native": {
+      "task": "4-1",
+      "rigid": "native",
+      "initial_state": {
+        "task_id": "4-1",
+        "episode_id": 0,
+        "episode_spec_sha256": "f7a5225b9558e30f0b16bf551ea6c4cb87c9ad2435e68e377a5e87273e180b35",
+        "task": {
+          "id": "4-1",
+          "scene": "kitchen",
+          "base": [
+            3.5,
+            -2.2,
+            -90
+          ],
+          "limit": 120.0,
+          "targets": [
+            "glass_tray"
+          ],
+          "bilateral": true,
+          "joint": null,
+          "zone": null,
+          "feed": null,
+          "protocol": "2026-10-28-v4",
+          "scope": "benchmark_task",
+          "initial_joint_position": 0.0,
+          "settle_s": 0.5,
+          "episode_id": 0,
+          "free_body_poses_world": []
+        },
+        "robot_profile": "d3_wujihand2_waist_yaw",
+        "base_pose_world": [
+          3.5,
+          -2.2,
+          -1.5707963267948966
+        ],
+        "time_s": 0.0,
+        "settle_s": 0.5,
+        "assets": {
+          "scene_config_sha256": "8e7ace4c7b319ae2bd0cf7a97d063a10085996ba537cf736dc8b4fed6c192493",
+          "scene_sha256": "a6a20b98f98115ff7fc8683effe345437e3fc8306007a845bf8601986155f8f2",
+          "robot_sha256": "453ab8d5282c9fe8a0dcf610f29be02c3196d5b757daefac6d48484c892046e8",
+          "robot_identity": {
+            "id": "d3_wujihand2_waist_yaw",
+            "asset_name": "d3_mobile_wujihand2_2",
+            "profile_sha256": "46a7cefe1e48b7efd65acd050cffc5db30ebe08b746ed3c8b0d174b53e12798b",
+            "import_config_sha256": "08c046bed59f3699677e4ce245fc4dda0400c7ad66186f1bc1d6327bf59284bd",
+            "model_sha256": "453ab8d5282c9fe8a0dcf610f29be02c3196d5b757daefac6d48484c892046e8",
+            "metadata_sha256": "94417c26e6e90214a09f3b83d1be3ef10d62a04d2db397696d82f4eb85ad2065",
+            "source_fingerprint": "7d5c423dcc9dc0e4a4ac1934bf1923800ea4ac085a279827aaf1cf45d0e6445d"
+          }
+        },
+        "physics_configuration": {
+          "project_revision": "44136fa355b3678a1146",
+          "applied_revision": "89ed1db6ed221c95bde6",
+          "overrides": {},
+          "parameters": {
+            "cup_fill": {
+              "label": "初始装液量",
+              "unit": "mL",
+              "minimum": 360.0,
+              "maximum": 416.988,
+              "step": 1.0,
+              "path": [
+                "config",
+                "liquid",
+                "initial_volume_ml"
+              ],
+              "value": 416.988,
+              "default": 416.988,
+              "application": "reset"
+            }
+          }
+        },
+        "verification_scene_sha256": "efd52cfa99f21034033b8aac8777a8fcbbded71d1c8f2fba406d6cbfab3e8fdb"
+      },
+      "steps": 20,
+      "physics_dt_s": 0.001,
+      "step_ms": 11.670358199626207,
+      "real_time_factor": 0.08568717282662577,
+      "contacts": 349,
+      "native_warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reset": {
+        "time_s": 0.0,
+        "contacts": 349,
+        "target_bodies": {
+          "glass_tray": {
+            "position_m": [
+              3.4999988701209355,
+              -3.3000009356233475,
+              0.9199740778698805
+            ],
+            "rotation_wxyz": [
+              0.9999999999989354,
+              -2.9573480665220204e-08,
+              1.9875755268734126e-08,
+              -1.459062575474212e-06
+            ]
+          }
+        },
+        "task_joints": {}
+      },
+      "first_step": {
+        "time_s": 0.001,
+        "contacts": 349,
+        "target_bodies": {
+          "glass_tray": {
+            "position_m": [
+              3.4999988697372255,
+              -3.300000935560042,
+              0.9199740783932977
+            ],
+            "rotation_wxyz": [
+              0.9999999999989354,
+              -2.9711291365400816e-08,
+              1.9661578519550808e-08,
+              -1.4590875442267129e-06
+            ]
+          }
+        },
+        "task_joints": {}
+      },
+      "last_step": {
+        "time_s": 0.02000000000000001,
+        "contacts": 349,
+        "target_bodies": {
+          "glass_tray": {
+            "position_m": [
+              3.499998860079439,
+              -3.3000009355446895,
+              0.9199740605564015
+            ],
+            "rotation_wxyz": [
+              0.9999999999989329,
+              -3.406983217529133e-08,
+              2.0185284499693333e-08,
+              -1.4607042757983603e-06
+            ]
+          }
+        },
+        "task_joints": {}
+      },
+      "model": {
+        "path": "runtime/scene.xml",
+        "bodies": 451,
+        "joints": 76,
+        "contact_geoms": 1661
+      },
+      "rigid_implementation": "mj_step1/mj_step2",
+      "pbf": {
+        "method": "PBF",
+        "backend": "Warp CUDA",
+        "particles": 4576,
+        "particle_volume_ml": 0.09112499999999998,
+        "initial_volume_ml": 416.988,
+        "spilled_particles": 0,
+        "spilled_volume_ml": 0.0,
+        "retained_fraction": 1.0,
+        "max_density_ratio": 1.0257091522216797,
+        "cup_reaction_n": [
+          0.014046121388673782,
+          -0.004072357434779406,
+          -4.114144325256348
+        ],
+        "max_cup_reaction_n": 7.922581672668457,
+        "kinetic_energy_j": 0.00018743630625889221,
+        "wall_leaks": 0,
+        "finite_errors": 0,
+        "particle_dt_s": 0.002
+      },
+      "reset_snapshot_max_errors": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "warp": {
+      "status": "failed",
+      "reason": "mm_benchmark.whole_body.tasks.errors.InvalidReset: The cup already spilled during preparation"
+    }
+  },
+  "local_contact": {
+    "probe": {
+      "scene": "kitchen",
+      "runtime_scene_sha256": "efd52cfa99f21034033b8aac8777a8fcbbded71d1c8f2fba406d6cbfab3e8fdb",
+      "engine": "Native MuJoCo 3.16.0",
+      "probe_radius_m": 0.004,
+      "scope": "Compiled full scene contact and passive motion. Sphere is a geometry probe, while the D3 trial is separate.",
+      "poses": [
+        {
+          "fraction": 0.0,
+          "joint_position": -0.0,
+          "joint_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "visual_bar_center_m": [
+            0.46999999572336726,
+            -0.9819629770140764,
+            1.6191999173397182
+          ],
+          "collision_bar_center_m": [
+            0.47000000000000003,
+            -0.9819630000000001,
+            1.6191999536861
+          ],
+          "grasp_site_world_m": [
+            0.47000000000000003,
+            -0.9819630000000001,
+            1.6191999536861
+          ],
+          "visual_to_collision_m": 4.321691495809544e-08,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            0.46,
+            -0.9819630000000001,
+            1.6191999536861
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999991,
+          "probe_to_panel_signed_m": 0.056000008945420635
+        },
+        {
+          "fraction": 0.5,
+          "joint_position": -0.78539815,
+          "joint_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "visual_bar_center_m": [
+            0.7982173873140916,
+            -1.1626501297876382,
+            1.619199917339718
+          ],
+          "collision_bar_center_m": [
+            0.7982173740846252,
+            -1.162650149065177,
+            1.6191999536861
+          ],
+          "grasp_site_world_m": [
+            0.7982173740846252,
+            -1.162650149065177,
+            1.6191999536861
+          ],
+          "visual_to_collision_m": 4.321691526515878e-08,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            0.7911463061780255,
+            -1.1555790813480458,
+            1.6191999536861
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999957,
+          "probe_to_panel_signed_m": 0.05600000894542058
+        },
+        {
+          "fraction": 1.0,
+          "joint_position": -1.5707963,
+          "joint_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "visual_bar_center_m": [
+            0.9025370244328478,
+            -1.522499982686658,
+            1.6191999173397182
+          ],
+          "collision_bar_center_m": [
+            0.9025370014469241,
+            -1.5224999869632916,
+            1.6191999536861
+          ],
+          "grasp_site_world_m": [
+            0.9025370014469241,
+            -1.5224999869632916,
+            1.6191999536861
+          ],
+          "visual_to_collision_m": 4.321691502950754e-08,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            0.9025370011789751,
+            -1.5124999869632916,
+            1.6191999536861
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999988,
+          "probe_to_panel_signed_m": 0.05600000894542061
+        }
+      ],
+      "passive_motion": {
+        "drive": "8 Nm applied about cabinet hinge",
+        "starting_joint_position": 0.0,
+        "reached_joint_position": -1.602364965840851,
+        "after_release": -1.5707442685208417,
+        "invalid_warnings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "no_joint_state_writes_during_motion": true
+      },
+      "cup": {
+        "mouth": {
+          "probe_center_m": [
+            3.4999921010793216,
+            -3.3000077292207193,
+            1.0567499771
+          ],
+          "nearest_geom": "open_glass_wall_31",
+          "signed_distance_m": 0.03599999999501023
+        },
+        "inner_floor": {
+          "probe_center_m": [
+            3.4999921010793216,
+            -3.3000077292207193,
+            0.942749979874
+          ],
+          "nearest_geom": "open_glass_bottom",
+          "signed_distance_m": -0.00399999997400002
+        },
+        "outer_floor": {
+          "probe_center_m": [
+            3.4999921010793216,
+            -3.3000077292207193,
+            0.9367499798
+          ],
+          "nearest_geom": "open_glass_bottom",
+          "signed_distance_m": -0.003999999951999952
+        }
+      },
+      "tray_grip_openings": {
+        "glass_tray": {
+          "probe_center_m": [
+            3.7239999138,
+            -3.299999926239252,
+            0.9717499803241341
+          ],
+          "nearest_geom": "glass_tray_rim_x_1",
+          "signed_distance_m": 0.00900000212413403
+        },
+        "plate_tray": {
+          "probe_center_m": [
+            3.7239999138,
+            -3.849999913945794,
+            0.9717499803241341
+          ],
+          "nearest_geom": "plate_tray_rim_x_1",
+          "signed_distance_m": 0.00900000212413403
+        }
+      }
+    },
+    "D3_contact_poses": {
+      "scene": "kitchen",
+      "task": "2-1",
+      "engine": "Native MuJoCo",
+      "scope": "Three projected D3 physically colliding poses. This verifies contact, not continuous motion.",
+      "poses": [
+        {
+          "fraction": 0.0,
+          "joint_position": -0.0,
+          "bar_center_m": [
+            0.47000000000000003,
+            -0.9819630000000001,
+            1.6191999536861
+          ],
+          "base_world_xyz_yaw": [
+            1.09,
+            -0.9819630000000001,
+            3.141592653589793
+          ],
+          "wrist_goal": [
+            0.56523,
+            -0.9895930000000002,
+            1.6086099536860998,
+            0.048887128817541585,
+            0.7189514274461639,
+            -0.32186444777801704,
+            0.6141027364095136
+          ],
+          "wrist_position_error_m": 2.14809009519432e-12,
+          "wrist_angle_error_rad": 1.8851757556000416e-12,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.012,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_proximal_abd_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46925816850589464,
+                -0.9741867668999261,
+                1.655548084347656
+              ],
+              "signed_distance_m": -0.004376925374007458
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46404849877974225,
+                -0.9832411520245847,
+                1.6443084784947783
+              ],
+              "signed_distance_m": -0.007825902596593262
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46404715736509283,
+                -0.983241429540634,
+                1.6447206001534214
+              ],
+              "signed_distance_m": -0.00782316289489868
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46444857504386283,
+                -0.9860333913695688,
+                1.633613435356954
+              ],
+              "signed_distance_m": -0.006232458697194878
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46444857528517236,
+                -0.9860333911931435,
+                1.6336131237742544
+              ],
+              "signed_distance_m": -0.006232459295046113
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4694236195067503,
+                -0.9887068855303625,
+                1.634982810664761
+              ],
+              "signed_distance_m": -0.006463056989171455
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46470768005822327,
+                -0.981573948535124,
+                1.6292716280107826
+              ],
+              "signed_distance_m": -0.009386798521002188
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46723568765815104,
+                -0.9840824182420659,
+                1.6162180251687217
+              ],
+              "signed_distance_m": -0.013073090259583758
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.46723499378684763,
+                -0.9840830241669798,
+                1.6161910265182013
+              ],
+              "signed_distance_m": -0.013071243562423299
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.47305301117823484,
+                -0.9824508447858767,
+                1.6165405813190605
+              ],
+              "signed_distance_m": -0.013835174136655087
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4730528699214682,
+                -0.9824508125878428,
+                1.616548261032998
+              ],
+              "signed_distance_m": -0.013835464102940192
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4653049837641681,
+                -0.9780530375746254,
+                1.6048665903609491
+              ],
+              "signed_distance_m": -0.007780182714529865
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4676064651328367,
+                -0.9829711084600591,
+                1.5926582100309585
+              ],
+              "signed_distance_m": -0.01483341661493339
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4676057120847563,
+                -0.9829714602508369,
+                1.592629550321928
+              ],
+              "signed_distance_m": -0.01483175147807255
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.4735311843128755,
+                -0.9822835267920446,
+                1.5981028427018709
+              ],
+              "signed_distance_m": -0.012907827675664257
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.474401142608023,
+                -0.9793099307113822,
+                1.5859072218381942
+              ],
+              "signed_distance_m": -0.009722094978768733
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.47387226194979654,
+                -0.9788694496449636,
+                1.5880891620713515
+              ],
+              "signed_distance_m": -0.010087518356955948
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.027770690917968747,
+            "bracket_m": 1.373291015623751e-06,
+            "outward_offset_m": 0.027769317626953123,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.47978304917959236,
+                  -0.9798923628762342,
+                  1.6488497256970982
+                ],
+                "signed_distance_m": -4.4279735692047363e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.47978304917959236,
+                  -0.9798923628762342,
+                  1.6488497256970982
+                ],
+                "signed_distance_m": -4.4279735692047363e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 5.227977968617819e-07,
+            "wrist_angle_error_rad": 2.7914689994093826e-06,
+            "retreat_azimuth_deg": 0.0
+          }
+        },
+        {
+          "fraction": 0.5,
+          "joint_position": -0.78539815,
+          "bar_center_m": [
+            0.7982173740846252,
+            -1.162650149065177,
+            1.6191999536861
+          ],
+          "base_world_xyz_yaw": [
+            1.3214763942468242,
+            -1.3182136339158816,
+            2.3561945035897933
+          ],
+          "wrist_goal": [
+            0.8644025697212822,
+            -1.2311405110041933,
+            1.6086099536860998,
+            -0.28017275703651007,
+            -0.541052320890283,
+            0.5724947718796766,
+            -0.5486486566503522
+          ],
+          "wrist_position_error_m": 0.001327993498222316,
+          "wrist_angle_error_rad": 0.01107307597084643,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.012,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.793966270941039,
+                -1.1598626389652802,
+                1.6401697971403295
+              ],
+              "signed_distance_m": -0.00983300418591306
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.7939663375052437,
+                -1.15986268238337,
+                1.6402678053874302
+              ],
+              "signed_distance_m": -0.009833163131695912
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.7934790595117944,
+                -1.1619216311456975,
+                1.6312127432610695
+              ],
+              "signed_distance_m": -0.01041169924936614
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.7934790797833896,
+                -1.1619216342229435,
+                1.6312268441622928
+              ],
+              "signed_distance_m": -0.010411740257197996
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.80007537584684,
+                -1.16668210582481,
+                1.6324577915433283
+              ],
+              "signed_distance_m": -0.01112384368149275
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8000753203575286,
+                -1.166681992338777,
+                1.632442687066097
+              ],
+              "signed_distance_m": -0.011124096367935161
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.7985208843257272,
+                -1.1562791146572016,
+                1.6275754512748626
+              ],
+              "signed_distance_m": -0.007243480428570783
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8010813708063059,
+                -1.1609485968700657,
+                1.6252505820276517
+              ],
+              "signed_distance_m": -0.013351393461451557
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8010785472861802,
+                -1.160950089146488,
+                1.6254274439920757
+              ],
+              "signed_distance_m": -0.013357784853874375
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8028745583253569,
+                -1.1613609253306856,
+                1.6266382595809756
+              ],
+              "signed_distance_m": -0.010349646483767164
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8028738584944026,
+                -1.161361163720334,
+                1.6265942430703597
+              ],
+              "signed_distance_m": -0.010351125957327671
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8006269797676288,
+                -1.1545722181393479,
+                1.6041650415629973
+              ],
+              "signed_distance_m": -0.0031406800148959073
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8025624964341164,
+                -1.1619593528607264,
+                1.6007159113446972
+              ],
+              "signed_distance_m": -0.011220529438816775
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8025676287139143,
+                -1.1619582265456834,
+                1.600943434171362
+              ],
+              "signed_distance_m": -0.011210009380555977
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8038209721248452,
+                -1.162623975290282,
+                1.6018470657443098
+              ],
+              "signed_distance_m": -0.008796226076571477
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8038213308129216,
+                -1.16262398247317,
+                1.6018137647608501
+              ],
+              "signed_distance_m": -0.008795508389979282
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8056718658875777,
+                -1.1608370668433765,
+                1.5855200778559344
+              ],
+              "signed_distance_m": -0.004656373937912441
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8052876040536203,
+                -1.160344476803397,
+                1.5876848668945964
+              ],
+              "signed_distance_m": -0.005126630994530126
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.0264276123046875,
+            "bracket_m": 1.373291015623751e-06,
+            "outward_offset_m": 0.026426239013671877,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.8065806825046338,
+                  -1.1681322536683205,
+                  1.6446879297806585
+                ],
+                "signed_distance_m": -1.608506342171698e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.8065806825046338,
+                  -1.1681322536683205,
+                  1.644687929780658
+                ],
+                "signed_distance_m": -1.6085063423440862e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 0.0004807063919543777,
+            "wrist_angle_error_rad": 0.004683993645784726,
+            "retreat_azimuth_deg": 0.0
+          }
+        },
+        {
+          "fraction": 1.0,
+          "joint_position": -1.5707963,
+          "bar_center_m": [
+            0.9025370014469241,
+            -1.5224999869632916,
+            1.6191999536861
+          ],
+          "base_world_xyz_yaw": [
+            1.2325370153802702,
+            -2.0424999781209756,
+            1.800796353589793
+          ],
+          "wrist_goal": [
+            0.8889070041593715,
+            -1.623729987328506,
+            1.6086099536860998,
+            -0.4688046242054773,
+            -0.280782905904324,
+            0.7359679595758555,
+            -0.3996677952415437
+          ],
+          "wrist_position_error_m": 0.0016479350662626294,
+          "wrist_angle_error_rad": 0.00912664079279333,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.018,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_proximal_abd_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9071221746261341,
+                -1.5220781634295537,
+                1.6554195392000848
+              ],
+              "signed_distance_m": -0.010791008595820242
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9018337302539069,
+                -1.5191136866242394,
+                1.647512300721126
+              ],
+              "signed_distance_m": -0.013089801570730818
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9018388572831322,
+                -1.519132929574857,
+                1.6520227923127497
+              ],
+              "signed_distance_m": -0.013129631634834592
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8946242056802909,
+                -1.5218158313459553,
+                1.6351593341758996
+              ],
+              "signed_distance_m": -0.004115365191080454
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.901984404110432,
+                -1.5199818534730825,
+                1.6265028916853739
+              ],
+              "signed_distance_m": -0.014846106275786648
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9019840777629563,
+                -1.5199805821215255,
+                1.6256609719856423
+              ],
+              "signed_distance_m": -0.014843481124967186
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9008204207271364,
+                -1.5202294813580939,
+                1.6184406352076506
+              ],
+              "signed_distance_m": -0.014357834262330392
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9008203277728821,
+                -1.520229376113276,
+                1.618436812375136
+              ],
+              "signed_distance_m": -0.014357552667230515
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9011865509892332,
+                -1.5292197277995867,
+                1.617625902817859
+              ],
+              "signed_distance_m": -0.006295614199204856
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9011866478863041,
+                -1.529219292082841,
+                1.6176553165691168
+              ],
+              "signed_distance_m": -0.006296507332616695
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9029076546645208,
+                -1.5205839379402577,
+                1.6012602096496353
+              ],
+              "signed_distance_m": -0.016103334527259358
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9028998612577088,
+                -1.5206335652348852,
+                1.605498845695135
+              ],
+              "signed_distance_m": -0.016203833766572126
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9024892359371133,
+                -1.5236480143498823,
+                1.6026876107208072
+              ],
+              "signed_distance_m": -0.01770260161825535
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8995557279634769,
+                -1.5292266740570895,
+                1.5918446556233685
+              ],
+              "signed_distance_m": -0.005284546183170489
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.8995557041662601,
+                -1.5292267275648577,
+                1.591801294146646
+              ],
+              "signed_distance_m": -0.0052844290607760224
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9047545889571247,
+                -1.529186150805065,
+                1.5868096124078244
+              ],
+              "signed_distance_m": -0.005913426139229284
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9047724752743577,
+                -1.5292415680303386,
+                1.5822584309342593
+              ],
+              "signed_distance_m": -0.0057969235860095706
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9008977455728334,
+                -1.5298751912347743,
+                1.5881079514078593
+              ],
+              "signed_distance_m": -0.004891246878281457
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+              "xyz_m": [
+                0.9008982712024085,
+                -1.529872898663518,
+                1.5882959325688617
+              ],
+              "signed_distance_m": -0.004895952464723858
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.022998046875,
+            "bracket_m": 7.629394531243061e-07,
+            "outward_offset_m": 0.022997283935546876,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.9043173033044873,
+                  -1.5323398425481285,
+                  1.6516864444108
+                ],
+                "signed_distance_m": -7.769518252764482e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "cab_1_left_group_1_left_door_handle_g1",
+                "xyz_m": [
+                  0.9043173033044873,
+                  -1.5323398425481285,
+                  1.6516864444108004
+                ],
+                "signed_distance_m": -7.769518252813636e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 2.3307935706803288e-06,
+            "wrist_angle_error_rad": 3.773388807707068e-05,
+            "retreat_azimuth_deg": 0.0
+          }
+        }
+      ]
+    },
+    "PBF_liquid": {
+      "scenarios": {
+        "rest": {
+          "segments": [
+            [
+              180,
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "runs": [
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0237704515457153,
+                "cup_reaction_n": [
+                  -0.0031192945316433907,
+                  -0.00018031243234872818,
+                  -4.089334011077881
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.00015506383932848943,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991030827055,
+                  -3.3000087324949137,
+                  0.9359734050428355
+                ],
+                "cup_up_z": 0.9999999999999777
+              }
+            },
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0238374471664429,
+                "cup_reaction_n": [
+                  -0.0010431042173877358,
+                  0.0009296187199652195,
+                  -4.088295936584473
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.00015570412503150365,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991031513235,
+                  -3.300008731876745,
+                  0.935973399662499
+                ],
+                "cup_up_z": 0.9999999999999777
+              }
+            }
+          ],
+          "repeat_inside_delta_ml": 0.0
+        },
+        "carry": {
+          "segments": [
+            [
+              60,
+              [
+                0,
+                0,
+                6.648852280000001,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              160,
+              [
+                0.55,
+                0,
+                6.648852280000001,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "runs": [
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0262340307235718,
+                "cup_reaction_n": [
+                  -0.36298999190330505,
+                  -0.0021192235872149467,
+                  -4.335845470428467
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.008114684125121984,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.5108210835795033,
+                  -3.301544316274427,
+                  0.9515190546211961
+                ],
+                "cup_up_z": 0.9993671248791572
+              }
+            },
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0265960693359375,
+                "cup_reaction_n": [
+                  -0.3745959401130676,
+                  -0.0032201935537159443,
+                  -4.342599391937256
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.008113203076555435,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.5108202699172644,
+                  -3.3015398656091874,
+                  0.9515199485019661
+                ],
+                "cup_up_z": 0.9993689759436183
+              }
+            }
+          ],
+          "repeat_inside_delta_ml": 0.0
+        },
+        "abrupt_brake": {
+          "segments": [
+            [
+              140,
+              [
+                1.1,
+                0,
+                6.648852280000001,
+                0,
+                0,
+                0
+              ]
+            ],
+            [
+              65,
+              [
+                -2.2,
+                0,
+                6.648852280000001,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "runs": [
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0275259017944336,
+                "cup_reaction_n": [
+                  1.510324239730835,
+                  -0.002679206430912018,
+                  -4.452968120574951
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.0067086187180025285,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.526450809730455,
+                  -3.3013697057092752,
+                  0.9494405486499419
+                ],
+                "cup_up_z": 0.998711094296827
+              }
+            },
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0273253917694092,
+                "cup_reaction_n": [
+                  1.5224195718765259,
+                  0.022031081840395927,
+                  -4.456423282623291
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.00671954256185356,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.526455310929487,
+                  -3.3013636258587664,
+                  0.9494384376310264
+                ],
+                "cup_up_z": 0.9987099016977787
+              }
+            }
+          ],
+          "repeat_inside_delta_ml": 0.0
+        },
+        "tip": {
+          "segments": [
+            [
+              85,
+              [
+                0,
+                0,
+                6.648852280000001,
+                0,
+                0.25,
+                0
+              ]
+            ],
+            [
+              160,
+              [
+                0,
+                0,
+                6.648852280000001,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "runs": [
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 3816,
+                "spilled_volume_ml": 347.73299999999995,
+                "retained_fraction": 0.16608391608391604,
+                "max_density_ratio": 1.0421518087387085,
+                "cup_reaction_n": [
+                  -0.0037386235781013966,
+                  -0.0026062442921102047,
+                  -0.0012878936249762774
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.15690247829367623,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 65.60999999999999,
+                "outside_ml": 351.37799999999993,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.460752586482848,
+                  -3.299648288886905,
+                  1.1927466367238009
+                ],
+                "cup_up_z": -0.9482909513862791
+              }
+            },
+            {
+              "start": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 0,
+                "spilled_volume_ml": 0.0,
+                "retained_fraction": 1.0,
+                "max_density_ratio": 1.0248152017593384,
+                "cup_reaction_n": [
+                  0.008672081865370274,
+                  0.0029591377824544907,
+                  -4.095913887023926
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.000180805225921388,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 416.98799999999994,
+                "outside_ml": 0.0,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.499991087132004,
+                  -3.3000087525625874,
+                  0.9359734007163399
+                ],
+                "cup_up_z": 0.9999999999999741
+              },
+              "end": {
+                "method": "PBF",
+                "backend": "Warp CUDA",
+                "particles": 4576,
+                "particle_volume_ml": 0.09112499999999998,
+                "initial_volume_ml": 416.988,
+                "spilled_particles": 3811,
+                "spilled_volume_ml": 347.27737499999995,
+                "retained_fraction": 0.16717657342657344,
+                "max_density_ratio": 1.0390058755874634,
+                "cup_reaction_n": [
+                  -0.01571277156472206,
+                  -0.0026796632446348667,
+                  -0.0055266679264605045
+                ],
+                "max_cup_reaction_n": 7.921726226806641,
+                "kinetic_energy_j": 0.15661581729383697,
+                "wall_leaks": 0,
+                "finite_errors": 0,
+                "particle_dt_s": 0.002,
+                "inside_ml": 65.518875,
+                "outside_ml": 351.46912499999996,
+                "inside_sink_aabb_ml": 0.0,
+                "cup_position_m": [
+                  3.4606838159999467,
+                  -3.299710961269126,
+                  1.1927532121938695
+                ],
+                "cup_up_z": -0.9481647936005646
+              }
+            }
+          ],
+          "repeat_inside_delta_ml": 0.09112499999999102
+        }
+      },
+      "support_load_n": {
+        "empty": 2.158218947391661,
+        "filled": 6.249531574956607,
+        "delta_n": 4.091312627564946,
+        "expected_water_weight_n": 4.09065228
+      },
+      "cup_mass_kg": 0.22,
+      "water_mass_kg": 0.41698799999999997,
+      "density_kg_m3": 1000,
+      "spacing_m": 0.0045,
+      "iterations": 6,
+      "capacity_ml": 573.0265000147782
+    }
+  },
+  "capture_camera": {
+    "ue5": {
+      "overview": {
+        "eye_ue_cm": [
+          514.0,
+          648.0,
+          252.0
+        ],
+        "target_ue_cm": [
+          255,
+          352,
+          83
+        ],
+        "rotation_ue_deg": {
+          "pitch": -23.252259071019708,
+          "yaw": -131.18592516570965,
+          "roll": -4.011811635375456e-07
+        },
+        "file": "ue-overview.png",
+        "sha256": "275a764052a7321a49526062b461c8f9d7e84e87c3604ffc7c78ea0b7dfa7077",
+        "roof_hidden": false
+      },
+      "top": {
+        "eye_ue_cm": [
+          244.0,
+          335.0,
+          655.0
+        ],
+        "target_ue_cm": [
+          244,
+          335,
+          0
+        ],
+        "rotation_ue_deg": {
+          "pitch": -90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "file": "ue-top.png",
+        "sha256": "f822a82506660660312af7d090dc0c97e957c3714f477af63cd7a99fffec8736",
+        "roof_hidden": true
+      },
+      "task": {
+        "eye_ue_cm": [
+          139.0,
+          608.0,
+          184.0
+        ],
+        "target_ue_cm": [
+          42,
+          492,
+          82
+        ],
+        "rotation_ue_deg": {
+          "pitch": -34.00165938546966,
+          "yaw": -129.902600262021,
+          "roll": -5.627249803497977e-07
+        },
+        "file": "ue-task.png",
+        "sha256": "007bb4591d3d045649a23a658092f0daac77a1e94c1e55eb4f08691adef03509",
+        "roof_hidden": false
+      }
+    },
+    "usd": {
+      "overview": {
+        "file": "usd-overview.png",
+        "position_m": [
+          5.14,
+          -6.48,
+          2.52
+        ],
+        "orientation": [
+          [
+            0.7525766946882936,
+            -0.25996450331775933,
+            0.6050179961181266
+          ],
+          [
+            0.6585046078897572,
+            0.2971022894890914,
+            -0.6914491383813397
+          ],
+          [
+            5.551115123125783e-17,
+            0.9187756454081109,
+            0.39478008233054157
+          ]
+        ],
+        "roof_hidden": false,
+        "sha256": "3a7e0b112eb1f82098d86d9b5ad356b700f1ea8774b208046d751aea04eaf84c"
+      },
+      "task": {
+        "file": "usd-task.png",
+        "position_m": [
+          1.39,
+          -6.08,
+          1.84
+        ],
+        "orientation": [
+          [
+            0.767136040002045,
+            -0.3587289527337405,
+            0.5318043198400463
+          ],
+          [
+            0.6414844473017101,
+            0.4289954485908373,
+            -0.6359721762454436
+          ],
+          [
+            0.0,
+            0.8290213770216663,
+            0.5592169135864007
+          ]
+        ],
+        "roof_hidden": false,
+        "sha256": "39bc81f3c403b47f808b9e049da2325e3b5c274f5c378a1506b21675a6708dfc"
+      },
+      "top": {
+        "file": "usd-top.png",
+        "position_m": [
+          2.44,
+          -3.35,
+          6.55
+        ],
+        "orientation": [
+          [
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            2.220446049250313e-16,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "roof_hidden": true,
+        "sha256": "8e411d34c51f4e2037f40187627117d478061543a72331ce033744afe8287b30"
+      }
+    },
+    "runner": {
+      "overview": {
+        "pos": [
+          5.139999866485596,
+          -6.480000019073486,
+          2.5199999809265137
+        ],
+        "forward": [
+          -0.6050180196762085,
+          0.6914491653442383,
+          -0.39478006958961487
+        ],
+        "up": [
+          -0.2599644958972931,
+          0.29710230231285095,
+          0.9187756180763245
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_overview",
+        "roof_hidden": false
+      },
+      "top": {
+        "pos": [
+          2.440000057220459,
+          -3.3499999046325684,
+          6.550000190734863
+        ],
+        "forward": [
+          -0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          1.0,
+          2.220446049250313e-16,
+          0.0
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_top",
+        "roof_hidden": true
+      },
+      "task": {
+        "pos": [
+          1.3899999856948853,
+          -6.079999923706055,
+          1.840000033378601
+        ],
+        "forward": [
+          -0.5318043231964111,
+          0.6359722018241882,
+          -0.5592169165611267
+        ],
+        "up": [
+          -0.35872894525527954,
+          0.4289954602718353,
+          0.8290213942527771
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_task",
+        "roof_hidden": false
+      }
+    },
+    "web": {
+      "overview": {
+        "pos": [
+          5.139999866485596,
+          -6.480000019073486,
+          2.5199999809265137
+        ],
+        "forward": [
+          -0.6050180028163699,
+          0.6914491460758514,
+          -0.3947800585884085
+        ],
+        "up": [
+          -0.2599644958972931,
+          0.29710230231285095,
+          0.9187756180763245
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": false,
+        "version": "3e67be739808a105226faf2f"
+      },
+      "top": {
+        "pos": [
+          2.440000057220459,
+          -3.3499999046325684,
+          6.550000190734863
+        ],
+        "forward": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          1,
+          2.220446049250313e-16,
+          0
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": true,
+        "version": "3e67be739808a105226faf2f"
+      },
+      "task": {
+        "pos": [
+          1.3899999856948853,
+          -6.079999923706055,
+          1.840000033378601
+        ],
+        "forward": [
+          -0.5318043127114551,
+          0.6359721892854774,
+          -0.559216905535709
+        ],
+        "up": [
+          -0.35872894525527954,
+          0.4289954602718353,
+          0.8290213942527771
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": false,
+        "version": "3e67be739808a105226faf2f"
+      }
+    }
+  },
+  "comparison_reference_pose": {}
+}
