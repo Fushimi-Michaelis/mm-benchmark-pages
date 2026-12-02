@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f0f2ed">
+<meta name="description" content="核对正式 MuJoCo 场景、查看机器人回放和记录现场问题。">
+<title>场景验收 · MM Benchmark</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="MM Benchmark 场景验收首页"><span class="mark" aria-hidden="true"></span><span>MM <strong>Benchmark</strong></span></a>
+  <nav aria-label="工作区">
+    <button id="nav-inspect" class="nav-tab active" type="button">场景检查</button>
+    <button id="nav-replay" class="nav-tab" type="button">任务回放</button>
+    <button id="nav-license" class="nav-tab" type="button">资产许可</button>
+  </nav>
+  <div class="connection"><span id="connection-dot"></span><span id="connection-label">正在载入</span></div>
+</header>
+
+<main>
+  <section id="scene-library" class="library" aria-label="场景库" hidden>
+    <div><h1>交互场景工作台</h1><p id="library-mode" class="muted">选择一个场景</p></div>
+    <div id="scene-cards" class="scene-cards"></div>
+  </section>
+  <section class="heading">
+    <div>
+      <div class="path">场景库 <span aria-hidden="true">/</span> <span id="scene-crumb">卧室</span></div>
+      <h1 id="scene-title">卧室</h1>
+      <p class="identity"><span id="detail-variant">等待正式初态</span><code id="detail-version"></code><span id="version-note"></span></p>
+    </div>
+    <div class="heading-actions">
+      <button id="latest" hidden type="button">打开当前版本</button>
+      <button id="feedback" class="primary" type="button" disabled>标记问题</button>
+    </div>
+  </section>
+
+  <div id="notice" class="notice" role="status" hidden></div>
+  <section class="workspace" aria-label="场景验收台">
+    <aside class="side left">
+      <div class="side-body">
+        <h2>场景</h2>
+        <label class="select-field">场景库<select id="scene-select"></select></label>
+        <label class="select-field">正式初态<select id="variant-select"></select></label>
+      </div>
+      <div class="side-body viewpoints">
+        <h2>固定视角</h2>
+        <div id="presets"></div>
+        <div class="view-memory">
+          <button id="save-view" type="button">保存视角</button>
+          <button id="restore-view" type="button">恢复</button>
+        </div>
+      </div>
+      <details class="side-body objects" open>
+        <summary>定位部件</summary>
+        <input id="object-search" type="search" placeholder="搜索名称或标识" aria-label="搜索部件">
+        <div id="objects"></div>
+      </details>
+    </aside>
+
+    <div class="center">
+      <section class="stage" aria-label="三维场景">
+        <div class="stage-head">
+          <div id="appearance" class="segments" aria-label="显示模式">
+            <button data-mode="original" aria-pressed="true" type="button">原始外观</button>
+            <button data-mode="white" aria-pressed="false" type="button">中性白模</button>
+            <button data-mode="collision" aria-pressed="false" type="button">碰撞叠加</button>
+            <button id="physical-view" data-mode="physical" aria-pressed="false" type="button" hidden>物理原位</button>
+            <button data-mode="contacts" aria-pressed="false" type="button">接触调试</button>
+          </div>
+          <div class="stage-switches">
+            <label><input id="hide-walls" type="checkbox"> 隐藏墙体</label>
+            <label><input id="hide-robot" type="checkbox"> 隐藏机器人</label>
+            <label id="bedding-visibility" hidden><input id="hide-bedding" type="checkbox"> 隐藏床垫和床品</label>
+            <button id="measure" type="button" aria-pressed="false">两点测距</button>
+            <label id="surface-control" hidden>液体<select id="water-mode"><option value="surface">重建液面</option><option value="particles">PBF 粒子</option></select></label>
+          </div>
+        </div>
+        <div id="viewport">
+          <div id="loading" class="loading">正在读取正式模型</div>
+          <div class="orientation" aria-hidden="true"><canvas id="orientation" width="72" height="64"></canvas></div>
+          <div class="stage-info">
+            <span id="stage-mode">结构预览</span><span id="measurement" hidden></span>
+          </div>
+          <div id="walk-buttons" class="walk-buttons" hidden>
+            <button type="button" data-walk="forward">前进</button><button type="button" data-walk="back">后退</button>
+            <button type="button" data-walk="left">左移</button><button type="button" data-walk="right">右移</button>
+          </div>
+        </div>
+        <div class="stage-footer">
+          <div class="segments">
+            <button id="orbit-mode" aria-pressed="true" type="button">环绕</button>
+            <button id="walk-mode" aria-pressed="false" type="button">第一人称</button>
+            <button id="focus-object" type="button">聚焦选中</button>
+          </div>
+          <span id="navigation-hint">拖拽环绕 · 右键平移 · 滚轮缩放</span>
+        </div>
+      </section>
+      <section class="replay" id="ue-evidence" aria-labelledby="ue-evidence-title" hidden>
+        <div><h2 id="ue-evidence-title">UE5 装配与试跑</h2>
+        <p>固定机位和已录制试跑。实时物理仍在场景检查面板运行。</p></div>
+        <div id="ue-evidence-links"></div>
+      </section>
+      <section id="replay-section" class="replay" aria-label="已录制回放">
+        <div class="replay-head">
+          <div><h2>已录制回放</h2><p id="record-description">选择一条运行记录</p></div>
+          <select id="replay-select" aria-label="回放记录"><option value="">选择回放</option></select>
+        </div>
+        <div id="timeline" hidden>
+          <div class="transport">
+            <button id="play" class="primary" type="button">播放</button>
+            <button id="step-back" type="button" aria-label="后退一帧">上一帧</button>
+            <button id="step-forward" type="button" aria-label="前进一帧">下一帧</button>
+            <input id="playhead" type="range" min="0" max="1" value="0" aria-label="回放时间轴">
+            <output id="time-readout">0.000 s</output>
+            <select id="speed" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select>
+          </div>
+          <div id="markers" aria-label="关键时刻"></div>
+          <div id="cameras-placeholder" class="cameras" aria-label="同步 RGB">
+            <button type="button" data-camera="cam_head"><canvas></canvas><span>头部 RGB</span></button>
+            <button type="button" data-camera="cam_left_wrist"><canvas></canvas><span>左腕 RGB</span></button>
+            <button type="button" data-camera="cam_right_wrist"><canvas></canvas><span>右腕 RGB</span></button>
+          </div>
+          <p id="camera-note"></p>
+        </div>
+      </section>
+    </div>
+
+    <aside class="side right" aria-label="部件与物理">
+      <div class="right-tabs segments" aria-label="检查面板">
+        <button id="inspect-tab" aria-pressed="true" type="button">部件</button>
+        <button id="physics-tab" aria-pressed="false" type="button">实时实验</button>
+      </div>
+      <div id="inspector" class="side-body"><p class="muted">点选场景内任一物体。</p></div>
+      <section id="live-panel" class="side-body live-panel" aria-label="实时仿真" hidden>
+        <div class="live-title"><h2>实时仿真</h2><output id="live-phase"></output></div>
+        <button id="live-connect" type="button">连接当前场景</button>
+        <div id="live-transport" hidden>
+          <div class="live-actions">
+            <button id="live-pause" class="primary" type="button">继续</button>
+            <button id="live-step" type="button">单步</button>
+            <button id="live-reset" type="button">重置</button>
+            <button id="live-manual" aria-pressed="false" type="button">拖动物体</button>
+          </div>
+          <p class="muted live-guide">启用拖动物体后按住左键施力。薄毯用单顶点约束，鼠标释放时解除约束。</p>
+          <div id="live-metrics" class="metric-grid"></div>
+          <figure id="live-history" hidden><figcaption id="live-history-label"></figcaption>
+            <canvas id="live-curve" width="320" height="96" aria-label="测量值随仿真时间变化"></canvas>
+          </figure>
+          <h2>可重复动作</h2>
+          <div id="live-demos" class="demo-buttons"></div>
+          <button id="live-repeat" type="button" disabled>用相同条件复测</button>
+          <pre id="live-compare" class="live-result"></pre>
+          <h2>物理参数 <span id="live-physics-version"></span></h2>
+          <div id="live-params"></div>
+          <div class="live-actions">
+            <button id="live-try" type="button">应用临时试验</button>
+            <button id="live-restore" type="button">恢复已保存</button>
+            <button id="live-diff" type="button" hidden>查看保存差异</button>
+            <button id="live-save" class="primary" type="button" hidden>保存到项目</button>
+          </div>
+          <pre id="live-difference" class="live-result"></pre>
+          <button id="live-provenance" type="button">下载试验记录</button>
+        </div>
+      </section>
+      <div id="experiment" class="side-body" hidden>
+        <h2>本地实时仿真</h2>
+        <p class="muted">对书桌把手沿导轨施力。复位到原起滑测试使用的 0.040 m。</p>
+        <p id="live-availability"></p>
+        <a id="local-experiment-link" href="http://127.0.0.1:18792/" hidden>打开本地实时版</a>
+        <label class="experiment-range">沿轴外力（N）<output id="force-value">1.85 N</output><input id="force" type="range" min="0" max="12" step=".05" value="1.85"></label>
+        <div class="experiment-actions">
+          <button id="experiment-pull" class="primary" type="button">持续施力</button>
+          <button id="experiment-release" type="button">松手</button>
+          <button id="experiment-reset" type="button">复位</button>
+        </div>
+        <div id="live-data" name="live data"></div>
+      </div>
+      <div id="metrics" class="side-body metrics" hidden><h2>当前帧</h2><div id="frame-metrics"></div><div id="contact-list"></div></div>
+    </aside>
+  </section>
+  <footer><a href="https://github.com/SII-LiuLab/mm_benchmark" rel="noopener">项目源码与本地复现</a><span id="footer-state">正式 MuJoCo 场景</span></footer>
+</main>
+
+<dialog id="feedback-dialog">
+  <div class="dialog-head"><div><h2>标记问题</h2><p id="feedback-context"></p></div><button class="dialog-close" data-close="feedback-dialog" type="button">关闭</button></div>
+  <form id="feedback-form">
+    <label>你观察到什么？<textarea id="feedback-note" rows="3" placeholder="例如：把手背后净空偏小，碰撞体与外观边缘不一致。"></textarea></label>
+    <div class="dialog-actions">
+      <button id="copy-feedback" type="button" class="primary">复制反馈</button>
+      <button id="download-feedback" type="button">下载反馈</button>
+      <button id="save-screenshot" type="button">保存截图</button>
+    </div>
+    <label>恢复链接<input id="feedback-link" type="url" readonly></label>
+    <p id="feedback-status" role="status"></p>
+  </form>
+</dialog>
+
+<dialog id="license-dialog">
+  <div class="dialog-head"><div><h2>资产许可</h2><p id="license-summary"></p></div><button data-close="license-dialog" type="button">关闭</button></div>
+  <div id="asset-rows"></div>
+</dialog>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
