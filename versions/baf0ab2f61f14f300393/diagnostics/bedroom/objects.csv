@@ -1,0 +1,26 @@
+stable_id,anchor,ue_actor,usd_prim,runner_body,stage,x_m,y_m,z_m,status
+floor,top,RLE_floor,/Root/RLE_room/RLE_floor,,ue,-0.6189188173613537,-2.8186067175865177,0.0,within_5mm
+floor,top,RLE_floor,/Root/RLE_room/RLE_floor,,usd_raw,-0.61891880352744,-2.818606654585748,1.862645149230957e-09,within_5mm
+floor,top,RLE_floor,/Root/RLE_room/RLE_floor,,usd_inspection,-0.61891880352744,-2.818606654585748,1.862645149230957e-09,within_5mm
+floor,top,RLE_floor,/Root/RLE_room/RLE_floor,,runner_visual,-0.6189188361167908,-2.818606634826139,1.86264551005344e-09,within_5mm
+floor,top,RLE_floor,/Root/RLE_room/RLE_floor,,runner_collision,-0.6189188034999998,-2.818606655,1.8600000012414242e-09,within_5mm
+rear-wall,center,RLE_rear_wall,/Root/RLE_room/RLE_rear_wall,,ue,-0.6189188173613536,0.065,1.3,within_5mm
+rear-wall,center,RLE_rear_wall,/Root/RLE_room/RLE_rear_wall,,usd_raw,-0.61891880352744,0.06499999854713678,1.2999999709427357,within_5mm
+rear-wall,center,RLE_rear_wall,/Root/RLE_room/RLE_rear_wall,,usd_inspection,-0.61891880352744,0.06499999854713678,1.2999999709427357,within_5mm
+rear-wall,center,RLE_rear_wall,/Root/RLE_room/RLE_rear_wall,,runner_visual,-0.6189188957214355,0.0649999980814755,1.29999996162951,within_5mm
+rear-wall,center,RLE_rear_wall,/Root/RLE_room/RLE_rear_wall,,runner_collision,-0.6189188035000002,0.06499999855,1.299999971,within_5mm
+entrance-wall,center,RLE_front_wall_left,/Root/RLE_room/RLE_front_wall_left,,ue,-2.87855961018573,-4.852213435173035,1.3,within_5mm
+entrance-wall,center,RLE_front_wall_left,/Root/RLE_room/RLE_front_wall_left,,usd_raw,-2.878559545844909,-4.852213326717614,1.2999999709427357,within_5mm
+entrance-wall,center,RLE_front_wall_left,/Root/RLE_room/RLE_front_wall_left,,usd_inspection,-2.878559545844909,-4.852213326717614,1.2999999709427357,within_5mm
+entrance-wall,center,RLE_front_wall_left,/Root/RLE_room/RLE_front_wall_left,,runner_visual,-2.8785595893859863,-4.852213144302368,1.29999996162951,within_5mm
+entrance-wall,center,RLE_front_wall_left,/Root/RLE_room/RLE_front_wall_left,,runner_collision,-2.878559546,-4.852213327,1.299999971,within_5mm
+drawer-handle,visual grasp shaft center paired with collision shaft center,RLE_bedside_drawer_handle,/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle,bedside_drawer,ue,1.0327186649997968,-0.44799458343273013,0.43812045504761776,within_5mm
+drawer-handle,visual grasp shaft center paired with collision shaft center,RLE_bedside_drawer_handle,/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle,bedside_drawer,usd_raw,1.0327186649997968,-0.44799458343273013,0.43812045504761776,within_5mm
+drawer-handle,visual grasp shaft center paired with collision shaft center,RLE_bedside_drawer_handle,/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle,bedside_drawer,usd_inspection,1.0327186649997968,-0.44799458343273013,0.43812045504761776,within_5mm
+drawer-handle,visual grasp shaft center paired with collision shaft center,RLE_bedside_drawer_handle,/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle,bedside_drawer,runner_visual,1.0327186630013967,-0.4369933355078943,0.4381177417664781,within_5mm
+drawer-handle,visual grasp shaft center paired with collision shaft center,RLE_bedside_drawer_handle,/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle,bedside_drawer,runner_collision,1.0327186653539826,-0.44799458274,0.438120456764,within_5mm
+entrance-hinge,hinge,RLE_entrance_door,/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door,entrance_door,ue,-2.4965444306524036,-4.869713433533907,0.0,within_5mm
+entrance-hinge,hinge,RLE_entrance_door,/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door,entrance_door,usd_raw,-2.496544374850287,-4.86971332468733,0.0,within_5mm
+entrance-hinge,hinge,RLE_entrance_door,/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door,entrance_door,usd_inspection,-2.496544374850287,-4.86971332468733,0.0,within_5mm
+entrance-hinge,hinge,RLE_entrance_door,/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door,entrance_door,runner_collision,-2.496544375,-4.869713325,0.0,within_5mm
+robot-base,native robot base frame,,,robot0_base_link,runner_collision,1.03272,-1.64,-5.208890246174991e-05,benchmark-only

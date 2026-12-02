@@ -1,0 +1,120 @@
+{
+  "scope": "public-rendered-scene",
+  "map_sha256": "718143c8be5aaac4b6226de33dabdad65552976689a1ac6b40c06993defd11ff",
+  "pictures": [
+    "ue-overview.png",
+    "ue-top.png",
+    "ue-task.png",
+    "usd-overview.png",
+    "usd-top.png",
+    "usd-task.png"
+  ],
+  "credits": [
+    {
+      "name": "haven-bed.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "linea-wardrobe.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/linea-120-textile-panel-wardrobe-d7898f5e",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "bookshelf.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-small-original-interior-furnishing-2f38979c",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "headphone-stand.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/arch-stand-headphone-stand-e204703d",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "pencil.glb",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/draft-pencil-writing-instrument-7d3558d0",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "NeoWorld-10K keyboard and mouse",
+      "source": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K/tree/2ce0608fac64c3f35b084447deaf395f1a1a9b66",
+      "license": "CC-BY-4.0",
+      "attribution": "Doxi-AI / NeoWorld",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "NeoWorld-10K carry_rigid_front_access_suitcase-58faee7795--00009",
+      "source": "https://huggingface.co/datasets/Doxi-AI/NeoWorld-10K/tree/2ce0608fac64c3f35b084447deaf395f1a1a9b66/objects/carry_rigid_front_access_suitcase-58faee7795--00009",
+      "license": "CC-BY-4.0",
+      "attribution": "Doxi-AI / NeoWorld",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Tevy Nightstand",
+      "source": "https://tevy.dev/models/nightstand",
+      "license": "CC0-1.0",
+      "attribution": "Tevy",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Poly Haven Metal Office Desk",
+      "source": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0-1.0",
+      "attribution": "Poly Haven",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Poly Haven Industrial Pipe Lamp",
+      "source": "https://polyhaven.com/a/industrial_pipe_lamp",
+      "license": "CC0-1.0",
+      "attribution": "Mateusz Sadek",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "RoboCasa furniture",
+      "source": "https://github.com/robocasa/robocasa#license",
+      "license": "CC-BY-4.0",
+      "attribution": "RoboCasa Team",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Innerscene Flush Drum",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/flush-drum-flush-mount-drum-light-d4c81849",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "ambientCG Fabric 010",
+      "source": "https://ambientcg.com/view?id=Fabric010",
+      "license": "CC0-1.0",
+      "attribution": "ambientCG",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "ambientCG Wood Floor 001",
+      "source": "https://ambientcg.com/view?id=WoodFloor001",
+      "license": "CC0-1.0",
+      "attribution": "ambientCG",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Poly Haven Wood Table 001",
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "license": "CC0-1.0",
+      "attribution": "Poly Haven",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    }
+  ],
+  "notice": "Checks cover rendered environment references. Asset bundles and D3 leaf sources are outside this raster review."
+}

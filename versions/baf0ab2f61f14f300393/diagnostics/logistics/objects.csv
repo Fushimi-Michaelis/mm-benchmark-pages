@@ -1,0 +1,26 @@
+stable_id,anchor,ue_actor,usd_prim,runner_body,stage,x_m,y_m,z_m,status
+floor,top,Open_L-ARC-01.floor,/Root/Open_L_ARC_01_floor,,ue,7.059999999999999,0.0,0.0,within_5mm
+floor,top,Open_L-ARC-01.floor,/Root/Open_L_ARC_01_floor,,usd_raw,7.059999842196703,0.0,5.587935447692871e-09,within_5mm
+floor,top,Open_L-ARC-01.floor,/Root/Open_L_ARC_01_floor,,usd_inspection,7.059999842196703,0.0,5.587935447692871e-09,within_5mm
+floor,top,Open_L-ARC-01.floor,/Root/Open_L_ARC_01_floor,,runner_visual,7.059999704360962,0.0,5.587936113826686e-09,within_5mm
+floor,top,Open_L-ARC-01.floor,/Root/Open_L_ARC_01_floor,,runner_collision,7.059999842000001,0.0,5.579999989846485e-09,within_5mm
+west-wall,center,Open_L-ARC-01.west,/Root/Open_L_ARC_01_west,,ue,-2.6500000000000004,0.0,1.9000000000000001,within_5mm
+west-wall,center,Open_L-ARC-01.west,/Root/Open_L_ARC_01_west,,usd_raw,-2.6499999407678843,0.0,1.899999976158142,within_5mm
+west-wall,center,Open_L-ARC-01.west,/Root/Open_L_ARC_01_west,,usd_inspection,-2.6499999407678843,0.0,1.899999976158142,within_5mm
+west-wall,center,Open_L-ARC-01.west,/Root/Open_L_ARC_01_west,,runner_visual,-2.649999976158142,0.0,1.899999976158142,within_5mm
+west-wall,center,Open_L-ARC-01.west,/Root/Open_L_ARC_01_west,,runner_collision,-2.649999941,0.0,1.899999976,within_5mm
+east-wall,center,Open_L-ARC-01.east,/Root/Open_L_ARC_01_east,,ue,16.77,0.0,1.9000000000000001,within_5mm
+east-wall,center,Open_L-ARC-01.east,/Root/Open_L_ARC_01_east,,usd_raw,16.76999962516129,0.0,1.899999976158142,within_5mm
+east-wall,center,Open_L-ARC-01.east,/Root/Open_L_ARC_01_east,,usd_inspection,16.76999962516129,0.0,1.899999976158142,within_5mm
+east-wall,center,Open_L-ARC-01.east,/Root/Open_L_ARC_01_east,,runner_visual,16.769999504089355,0.0,1.899999976158142,within_5mm
+east-wall,center,Open_L-ARC-01.east,/Root/Open_L_ARC_01_east,,runner_collision,16.76999963,0.0,1.899999976,within_5mm
+connecting-hinge,hinge,Open_L-DOR-01.01__door_leaf,/Root/Open_L_DOR_01_01/Open_L_DOR_01_01__door_leaf,connecting_door,ue,6.57,-3.793,0.0,within_5mm
+connecting-hinge,hinge,Open_L-DOR-01.01__door_leaf,/Root/Open_L_DOR_01_01/Open_L_DOR_01_01__door_leaf,connecting_door,usd_raw,6.569999853149056,-3.7929999152198435,0.0,within_5mm
+connecting-hinge,hinge,Open_L-DOR-01.01__door_leaf,/Root/Open_L_DOR_01_01/Open_L_DOR_01_01__door_leaf,connecting_door,usd_inspection,6.569999853149056,-3.7929999152198435,0.0,within_5mm
+connecting-hinge,hinge,Open_L-DOR-01.01__door_leaf,/Root/Open_L_DOR_01_01/Open_L_DOR_01_01__door_leaf,connecting_door,runner_collision,6.5699998531,-3.792999915,0.0,within_5mm
+partition-header,center,Open_L-ARC-04.header,/Root/Open_L_ARC_04_header,,ue,6.5600000000000005,-3.33,2.9889999847412105,within_5mm
+partition-header,center,Open_L-ARC-04.header,/Root/Open_L_ARC_04_header,,usd_raw,6.559999853372574,-3.3299999255687,2.9889999408274885,within_5mm
+partition-header,center,Open_L-ARC-04.header,/Root/Open_L_ARC_04_header,,usd_inspection,6.559999853372574,-3.3299999255687,2.9889999408274885,within_5mm
+partition-header,center,Open_L-ARC-04.header,/Root/Open_L_ARC_04_header,,runner_visual,6.559999942779541,-3.3300000429153442,2.9889999628067017,within_5mm
+partition-header,center,Open_L-ARC-04.header,/Root/Open_L_ARC_04_header,,runner_collision,6.5599998534,-3.329999926,2.988999941,within_5mm
+robot-base,native robot base frame,,,robot0_base_link,runner_collision,7.9,-3.33,-5.208890246174991e-05,benchmark-only

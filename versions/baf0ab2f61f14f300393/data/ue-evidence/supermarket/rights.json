@@ -1,0 +1,134 @@
+{
+  "scope": "public-rendered-scene",
+  "map_sha256": "879a371c1764e35f5b743fba480bc27539039e63967b912ff75e34e2e59432b4",
+  "pictures": [
+    "ue-overview.png",
+    "ue-top.png",
+    "ue-task.png",
+    "usd-overview.png",
+    "usd-top.png",
+    "usd-task.png"
+  ],
+  "credits": [
+    {
+      "name": "concrete",
+      "source": "https://ambientcg.com/a/Concrete034",
+      "license": "CC0-1.0",
+      "attribution": "ambientCG",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "grocery-shelf-run",
+      "source": "https://tevy.dev/models/grocery-shelf-run",
+      "license": "CC0-1.0",
+      "attribution": "Tevy",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "produce-display",
+      "source": "https://tevy.dev/models/produce-display",
+      "license": "CC0-1.0",
+      "attribution": "Tevy",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "glass-door-fridge-row",
+      "source": "https://tevy.dev/models/glass-door-fridge-row",
+      "license": "CC0-1.0",
+      "attribution": "Tevy",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "refrigerated-display",
+      "source": "https://grab3d.com/models/furniture/refrigerated-display/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "bakery-display-case",
+      "source": "https://grab3d.com/models/furniture/bakery-display-case/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "freezer-chest",
+      "source": "https://grab3d.com/models/furniture/freezer-chest/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "end-cap-display",
+      "source": "https://grab3d.com/models/furniture/end-cap-display/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "grab-checkout-counter",
+      "source": "https://grab3d.com/models/furniture/checkout-counter/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "self-checkout",
+      "source": "https://grab3d.com/models/electronics/self-checkout/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "grab-cereal-box",
+      "source": "https://grab3d.com/models/food/cereal-box/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "grab-chips-bag",
+      "source": "https://grab3d.com/models/food/chips-bag/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "grab-juice-bottle",
+      "source": "https://grab3d.com/models/food/juice-bottle/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "food_apple_01",
+      "source": "https://polyhaven.com/a/food_apple_01",
+      "license": "CC0-1.0",
+      "attribution": "Oliver Harries / Poly Haven",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "milk-carton",
+      "source": "https://grab3d.com/models/food/milk-carton/",
+      "license": "CC0-1.0",
+      "attribution": "Grab3D",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    },
+    {
+      "name": "Original task shopping cart",
+      "source": "src/mm_benchmark/simulation/scenes/supermarket/build.py",
+      "license": "Project-authored",
+      "attribution": "Mobile Manipulation Benchmark",
+      "adaptation": "Exported procedural wire-basket assembly and matching parts."
+    },
+    {
+      "name": "Innerscene Square Ceiling Panel",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/panel-light-square-ceiling-panel-8047dac1",
+      "license": "CC0-1.0",
+      "attribution": "Innerscene",
+      "adaptation": "Imported with mapped materials and assembled into the saved level."
+    }
+  ],
+  "notice": "Checks cover rendered environment references. Asset bundles and D3 leaf sources are outside this raster review."
+}

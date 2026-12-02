@@ -1,0 +1,4925 @@
+{
+  "scene": "bedroom",
+  "episode": 0,
+  "seed": 0,
+  "verification": {
+    "authored_contact_probes": {
+      "scene": "bedroom",
+      "runtime_scene_sha256": "bd1a56cc3d8f8b6a5057c98e154ea751cc38bccde08a2e72cb256b442ad512d2",
+      "engine": "Native MuJoCo 3.16.0",
+      "probe_radius_m": 0.004,
+      "scope": "Compiled full scene contact and passive motion. Sphere is a geometry probe, while the D3 trial is separate.",
+      "poses": [
+        {
+          "fraction": 0.0,
+          "joint_position": 0.0,
+          "joint_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "visual_bar_center_m": [
+            1.0327186649997968,
+            -0.44799458343273013,
+            0.43812045504761776
+          ],
+          "collision_bar_center_m": [
+            1.0327186653539826,
+            -0.44799458274,
+            0.438120456764
+          ],
+          "grasp_site_world_m": [
+            1.0327186653539826,
+            -0.44799458274,
+            0.438120456764
+          ],
+          "visual_to_collision_m": 1.8844868518221922e-09,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            1.0327186653539826,
+            -0.44399298253799996,
+            0.438120456764
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999978,
+          "probe_to_panel_signed_m": 0.01800197359099996
+        },
+        {
+          "fraction": 0.5,
+          "joint_position": 0.16,
+          "joint_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "visual_bar_center_m": [
+            1.0327186649997968,
+            -0.60799458343273,
+            0.43812045504761776
+          ],
+          "collision_bar_center_m": [
+            1.0327186653539826,
+            -0.60799458274,
+            0.438120456764
+          ],
+          "grasp_site_world_m": [
+            1.0327186653539826,
+            -0.60799458274,
+            0.438120456764
+          ],
+          "visual_to_collision_m": 1.8844868314165064e-09,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            1.0327186653539826,
+            -0.6039929825379999,
+            0.438120456764
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999978,
+          "probe_to_panel_signed_m": 0.018001973590999903
+        },
+        {
+          "fraction": 1.0,
+          "joint_position": 0.32,
+          "joint_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "visual_bar_center_m": [
+            1.0327186649997968,
+            -0.7679945834327302,
+            0.43812045504761776
+          ],
+          "collision_bar_center_m": [
+            1.0327186653539826,
+            -0.7679945827400001,
+            0.438120456764
+          ],
+          "grasp_site_world_m": [
+            1.0327186653539826,
+            -0.7679945827400001,
+            0.438120456764
+          ],
+          "visual_to_collision_m": 1.8844868314165064e-09,
+          "collision_to_grasp_m": 0.0,
+          "probe_center_m": [
+            1.0327186653539826,
+            -0.7639929825380001,
+            0.438120456764
+          ],
+          "probe_to_bar_signed_m": -0.003999999999999978,
+          "probe_to_panel_signed_m": 0.018001973591000014
+        }
+      ],
+      "passive_motion": {
+        "drive": "8 N applied at visible bar",
+        "starting_joint_position": 0.0,
+        "reached_joint_position": 0.32233736823156184,
+        "after_release": 0.32000002370005065,
+        "invalid_warnings": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "no_joint_state_writes_during_motion": true
+      }
+    },
+    "d3_prescribed_pose_probes": {
+      "scene": "bedroom",
+      "task": "2-3",
+      "engine": "Native MuJoCo",
+      "scope": "Three projected D3 physically colliding poses. This verifies contact, not continuous motion.",
+      "poses": [
+        {
+          "fraction": 0.0,
+          "joint_position": 0.0,
+          "bar_center_m": [
+            1.0327186653539826,
+            -0.44799458274,
+            0.438120456764
+          ],
+          "base_world_xyz_yaw": [
+            0.8627186653539826,
+            -0.85799458274,
+            2.199114857512855
+          ],
+          "wrist_goal": [
+            1.0221286653539825,
+            -0.54322458274,
+            0.44575045676400005,
+            0.8519028702256181,
+            0.4811512936300594,
+            -0.18891300499856292,
+            0.08406431396191259
+          ],
+          "wrist_position_error_m": 2.670005506159368e-08,
+          "wrist_angle_error_rad": 8.503951379507137e-08,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.012,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0578662345332994,
+                -0.44497440067056304,
+                0.4387639388746609
+              ],
+              "signed_distance_m": -0.001827322147210741
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0582798637865298,
+                -0.44497305434092915,
+                0.4387642174074684
+              ],
+              "signed_distance_m": -0.0018245724071923378
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.047140678341231,
+                -0.44486093843879915,
+                0.4404161453541744
+              ],
+              "signed_distance_m": -0.00023405357128714494
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0471403839218838,
+                -0.44486093866681775,
+                0.44041614518746636
+              ],
+              "signed_distance_m": -0.00023405413620958867
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0485400743549884,
+                -0.4476619448492917,
+                0.4418750447514032
+              ],
+              "signed_distance_m": -0.00046561844788059795
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0484557470062363,
+                -0.44766188533338036,
+                0.44187674850745456
+              ],
+              "signed_distance_m": -0.0004622060669495323
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0427903423137463,
+                -0.44569340009884095,
+                0.43795130293858986
+              ],
+              "signed_distance_m": -0.0033884178242287854
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.029461109066158,
+                -0.44757484896374655,
+                0.438369818614578
+              ],
+              "signed_distance_m": -0.007057354043255
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0294884671759266,
+                -0.4475755520732045,
+                0.43836920462248896
+              ],
+              "signed_distance_m": -0.0070592253271241304
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0298851445575898,
+                -0.4480958236018239,
+                0.43807165255567015
+              ],
+              "signed_distance_m": -0.007831823920573237
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.029892124928467,
+                -0.44809569520821935,
+                0.43807162328965593
+              ],
+              "signed_distance_m": -0.007832087481873124
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0183853415922393,
+                -0.4456043320988449,
+                0.4361296930973215
+              ],
+              "signed_distance_m": -0.001781805627551771
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0059930611272034,
+                -0.44834575587482517,
+                0.43791888486493324
+              ],
+              "signed_distance_m": -0.008824733992172883
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0059642379971332,
+                -0.4483449985330802,
+                0.4379192386614722
+              ],
+              "signed_distance_m": -0.008823059361222423
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.011690626902908,
+                -0.44853869454449585,
+                0.43817327847557325
+              ],
+              "signed_distance_m": -0.006909860952584689
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                0.9994259393042761,
+                -0.44982713368821636,
+                0.437015775110396
+              ],
+              "signed_distance_m": -0.00372368429406284
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0016102444758397,
+                -0.4495177549168174,
+                0.43689168332214817
+              ],
+              "signed_distance_m": -0.004089155103626047
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.021639251708984376,
+            "bracket_m": 7.629394531277756e-07,
+            "outward_offset_m": 0.02163848876953125,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906858448656,
+                  -0.4519092408209933,
+                  0.43729189987148914
+                ],
+                "signed_distance_m": -4.389897962637883e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906858448656,
+                  -0.4519092408209933,
+                  0.43729189987148914
+                ],
+                "signed_distance_m": -4.389897962637883e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 3.4827011409376096e-07,
+            "wrist_angle_error_rad": 1.8861884962525588e-06
+          }
+        },
+        {
+          "fraction": 0.5,
+          "joint_position": 0.16,
+          "bar_center_m": [
+            1.0327186653539826,
+            -0.60799458274,
+            0.438120456764
+          ],
+          "base_world_xyz_yaw": [
+            0.8627186653539826,
+            -1.0179945827399999,
+            2.199114857512855
+          ],
+          "wrist_goal": [
+            1.0221286653539825,
+            -0.70322458274,
+            0.44575045676400005,
+            0.8519028702256181,
+            0.4811512936300594,
+            -0.18891300499856292,
+            0.08406431396191259
+          ],
+          "wrist_position_error_m": 1.8910203950821314e-08,
+          "wrist_angle_error_rad": 6.573669558253878e-08,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.012,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.057866229644569,
+                -0.604974398011301,
+                0.4387639394528381
+              ],
+              "signed_distance_m": -0.0018273167041042875
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0582798587429294,
+                -0.6049730516838292,
+                0.43876421798522075
+              ],
+              "signed_distance_m": -0.0018245669684926293
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.047140672969836,
+                -0.6048609369424558,
+                0.44041614651711636
+              ],
+              "signed_distance_m": -0.00023404978256719687
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0471403785352824,
+                -0.6048609371704857,
+                0.4404161463504
+              ],
+              "signed_distance_m": -0.00023405034751780655
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0485400638021365,
+                -0.6076619449653248,
+                0.4418750441068408
+              ],
+              "signed_distance_m": -0.0004656197550536007
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0484557495222495,
+                -0.6076618854586759,
+                0.4418767475985358
+              ],
+              "signed_distance_m": -0.0004622079035936776
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0427903387742985,
+                -0.6056933970027762,
+                0.4379513027375481
+              ],
+              "signed_distance_m": -0.003388411619284496
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0294611042054174,
+                -0.6075748476418601,
+                0.43836981977063266
+              ],
+              "signed_distance_m": -0.007057350526704562
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0294884623302831,
+                -0.60757555075172,
+                0.4383692057781716
+              ],
+              "signed_distance_m": -0.007059221811671518
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0298851414906263,
+                -0.6080958204343183,
+                0.43807165185298386
+              ],
+              "signed_distance_m": -0.007831830409219316
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0298921218585708,
+                -0.6080956920408063,
+                0.4380716225869928
+              ],
+              "signed_distance_m": -0.007832093970328578
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0183853393215454,
+                -0.6056043296928648,
+                0.43612969115803
+              ],
+              "signed_distance_m": -0.0017817994478664908
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0059930573651665,
+                -0.6083457536161998,
+                0.4379188859059825
+              ],
+              "signed_distance_m": -0.008824729013815157
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0059642342234125,
+                -0.6083449962740792,
+                0.43791923970271235
+              ],
+              "signed_distance_m": -0.00882305438202053
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0116906290960472,
+                -0.6085386912786368,
+                0.4381732781308849
+              ],
+              "signed_distance_m": -0.006909867520350697
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                0.9994259357282467,
+                -0.6098271317682797,
+                0.43701577622637844
+              ],
+              "signed_distance_m": -0.003723688734926522
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0016102409727974,
+                -0.6095177534643106,
+                0.4368916844510641
+              ],
+              "signed_distance_m": -0.004089158782274631
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.021639251708984376,
+            "bracket_m": 7.629394531277756e-07,
+            "outward_offset_m": 0.02163848876953125,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906299325209,
+                  -0.6119092189851869,
+                  0.43729190629041126
+                ],
+                "signed_distance_m": -4.845509419125656e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906299325206,
+                  -0.6119092189851869,
+                  0.43729190629041126
+                ],
+                "signed_distance_m": -4.845509419286118e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 4.999021224888771e-07,
+            "wrist_angle_error_rad": 2.705964740187515e-06
+          }
+        },
+        {
+          "fraction": 1.0,
+          "joint_position": 0.32,
+          "bar_center_m": [
+            1.0327186653539826,
+            -0.7679945827400001,
+            0.438120456764
+          ],
+          "base_world_xyz_yaw": [
+            0.8627186653539826,
+            -1.17799458274,
+            2.199114857512855
+          ],
+          "wrist_goal": [
+            1.0221286653539825,
+            -0.8632245827400001,
+            0.44575045676400005,
+            0.8519028702256181,
+            0.4811512936300594,
+            -0.18891300499856292,
+            0.08406431396191259
+          ],
+          "wrist_position_error_m": 2.5927118156760615e-08,
+          "wrist_angle_error_rad": 8.31698016400861e-08,
+          "wrist_phase": "insert_wrist_world",
+          "wrist_outset_m": 0.012,
+          "curl_reserve": 0.025,
+          "finger_bar_contacts": [
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0578662340431206,
+                -0.7649744004077994,
+                0.43876393893187204
+              ],
+              "signed_distance_m": -0.0018273216093402066
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0582798632814547,
+                -0.7649730540783708,
+                0.43876421746463934
+              ],
+              "signed_distance_m": -0.0018245718697398584
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0471406778019214,
+                -0.7648609382896421,
+                0.4404161454700245
+              ],
+              "signed_distance_m": -0.000234053193709937
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0471403833810955,
+                -0.7648609385176618,
+                0.44041614530331563
+              ],
+              "signed_distance_m": -0.0002340537586351203
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0484557472401688,
+                -0.7676618853453596,
+                0.4418767484217567
+              ],
+              "signed_distance_m": -0.00046220624014854016
+            },
+            {
+              "robot_geom": "robot0_r_index_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0485400733030623,
+                -0.7676619448603597,
+                0.4418750446917136
+              ],
+              "signed_distance_m": -0.0004656185689884885
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0427903419551898,
+                -0.7656933997943789,
+                0.4379513029188694
+              ],
+              "signed_distance_m": -0.003388417214051566
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0294884666874506,
+                -0.7675755519412564,
+                0.438369204737903
+              ],
+              "signed_distance_m": -0.0070592249760786235
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.029461108576215,
+                -0.7675748488317593,
+                0.4383698187300283
+              ],
+              "signed_distance_m": -0.007057353692102717
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.029885144245922,
+                -0.7680958232911863,
+                0.43807165248667
+              ],
+              "signed_distance_m": -0.007831824556965336
+            },
+            {
+              "robot_geom": "robot0_r_middle_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0298921246165529,
+                -0.7680956948975899,
+                0.43807162322065785
+              ],
+              "signed_distance_m": -0.007832088118248445
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0183853413566695,
+                -0.7656043318645327,
+                0.4361296929085917
+              ],
+              "signed_distance_m": -0.0017818050258983514
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.005993060744689,
+                -0.7683457556513587,
+                0.43791888496797104
+              ],
+              "signed_distance_m": -0.00882473349957546
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0059642376134925,
+                -0.7683449983095776,
+                0.4379192387645283
+              ],
+              "signed_distance_m": -0.008823058868543825
+            },
+            {
+              "robot_geom": "robot0_r_ring_finger_tip_sensor_frame_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.011690627074001,
+                -0.7685386942241503,
+                0.4381732784418384
+              ],
+              "signed_distance_m": -0.006909861596796851
+            },
+            {
+              "robot_geom": "robot0_r_pinky_middle_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                0.9994259389399329,
+                -0.7698271334977174,
+                0.4370157752211633
+              ],
+              "signed_distance_m": -0.0037236847347312217
+            },
+            {
+              "robot_geom": "robot0_r_pinky_distal_collision_0",
+              "scene_geom": "drawer_handle",
+              "xyz_m": [
+                1.0016102441183823,
+                -0.7695177547719725,
+                0.43689168343478557
+              ],
+              "signed_distance_m": -0.004089155470540189
+            }
+          ],
+          "other_scene_penetrations_over_1mm": [],
+          "first_touch": {
+            "status": "contact",
+            "last_free_m": 0.021639251708984376,
+            "bracket_m": 7.629394531277756e-07,
+            "outward_offset_m": 0.02163848876953125,
+            "contacts": [
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906712056087,
+                  -0.7719092351048661,
+                  0.43729190155131287
+                ],
+                "signed_distance_m": -4.509164776439218e-07
+              },
+              {
+                "robot_geom": "robot0_r_index_finger_middle_collision_0",
+                "scene_geom": "drawer_handle",
+                "xyz_m": [
+                  1.0614906712056087,
+                  -0.7719092351048661,
+                  0.43729190155131287
+                ],
+                "signed_distance_m": -4.509164776439218e-07
+              }
+            ],
+            "other_scene_penetrations_over_1mm": [],
+            "wrist_position_error_m": 3.8796806665303066e-07,
+            "wrist_angle_error_rad": 2.100703918253529e-06
+          }
+        }
+      ]
+    },
+    "final_geometry_signature_agrees": true,
+    "final_scene_sha256": "41be04e76f823a1c6d51619f07e9350c70afa84906cfbbefebcad2d00066112e",
+    "compared_collision_geoms": 355
+  },
+  "pending": [
+    "原 D3 轨迹在 13.413 s 触及抽屉面板，12 mm 腕部外移复试在 14.449 s 的插入阶段仍触及面板。",
+    "衣柜的六扇定稿门与旧模型五扇门仍待逐件匹配。",
+    "床边拉杆箱局部试验已有证据，整场景关节接入待复核。"
+  ],
+  "comparison_baseline": "fe12fca348c5307adfc7",
+  "backends": "Native MuJoCo dynamic rigid scene and Newton VBD blanket, separate D3 pose tests",
+  "anchor_measurements": {
+    "scene": "bedroom",
+    "seed": 0,
+    "task": "2-3",
+    "unit": "meter, right-handed Z up",
+    "map_sha256": "718143c8be5aaac4b6226de33dabdad65552976689a1ac6b40c06993defd11ff",
+    "stage_sha256": "cb7f996a90ee4327c67c882ba2e1f61b02ac811d826408bdb505d29188a0ddf9",
+    "usd_collision_prims": 0,
+    "objects": [
+      {
+        "id": "floor",
+        "anchor": "top",
+        "ue_actor": "RLE_floor",
+        "usd_prim": "/Root/RLE_room/RLE_floor",
+        "runner_body": null,
+        "ue": {
+          "anchor_m": [
+            -0.6189188173613537,
+            -2.8186067175865177,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -3.2025443056426037,
+              -5.63721328496933,
+              -0.14
+            ],
+            [
+              1.9647066709198964,
+              -1.5020370540241858e-07,
+              0.0
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.6189188173613536,
+              -2.8186067175865177,
+              -0.07,
+              1.0
+            ]
+          ]
+        },
+        "usd_raw": {
+          "anchor_m": [
+            -0.61891880352744,
+            -2.818606654585748,
+            1.862645149230957e-09
+          ],
+          "bounds_m": [
+            [
+              -3.202544120147313,
+              -5.6372132696522765,
+              -0.1399999987334013
+            ],
+            [
+              1.964706513092433,
+              -3.9519219896533286e-08,
+              1.862645149230957e-09
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              -2.818606654585748,
+              -0.06999999843537807,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              -2.818606654585748,
+              -0.06999999843537807,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "usd_inspection": {
+          "anchor_m": [
+            -0.61891880352744,
+            -2.818606654585748,
+            1.862645149230957e-09
+          ],
+          "bounds_m": [
+            [
+              -3.202544120147313,
+              -5.6372132696522765,
+              -0.1399999987334013
+            ],
+            [
+              1.964706513092433,
+              -3.9519219896533286e-08,
+              1.862645149230957e-09
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              -2.818606654585748,
+              -0.06999999843537807,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              -2.818606654585748,
+              -0.06999999843537807,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "runner_visual_geoms": [
+          {
+            "geom": "usd_visual_151",
+            "web_object_id": "geom:usd_visual_151",
+            "body": "world",
+            "world_m": [
+              -0.6189188361167908,
+              -2.818606634826139,
+              -0.06999999936670066
+            ],
+            "world_rotation": [
+              [
+                0.0,
+                -1.0000000000000027,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0000000000000027
+              ],
+              [
+                1.0000000000000027,
+                0.0,
+                0.0
+              ]
+            ],
+            "local_m": [
+              -0.6189188361167908,
+              -2.818606634826139,
+              -0.06999999936670066
+            ],
+            "local_quat_wxyz": [
+              0.5000000000000007,
+              0.5000000000000007,
+              -0.5000000000000007,
+              0.5000000000000007
+            ],
+            "local_aabb_center_m": [
+              1.3877787807814457e-17,
+              0.0,
+              0.0
+            ],
+            "aabb_half_m": [
+              0.07000000122934598,
+              2.583625376224525,
+              2.818606595306925
+            ],
+            "aabb_full_m": [
+              0.14000000245869196,
+              5.16725075244905,
+              5.63721319061385
+            ],
+            "world_aabb_m": [
+              [
+                -3.202544212341323,
+                -5.637213230133072,
+                -0.1400000005960468
+              ],
+              [
+                1.9647065401077413,
+                -3.951920657385699e-08,
+                1.86264551005344e-09
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.07000000122934599,
+              2.583625376224525,
+              2.818606595306925
+            ],
+            "collision_enabled": false
+          }
+        ],
+        "runner_visual_anchor_m": [
+          -0.6189188361167908,
+          -2.818606634826139,
+          1.86264551005344e-09
+        ],
+        "runner_collision": {
+          "geom": "floor",
+          "web_object_id": "geom:floor",
+          "body": "world",
+          "world_m": [
+            -0.6189188035,
+            -2.818606655,
+            -0.06999999844
+          ],
+          "world_rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "local_m": [
+            -0.6189188035,
+            -2.818606655,
+            -0.06999999844
+          ],
+          "local_quat_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_aabb_center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aabb_half_m": [
+            2.583625317,
+            2.818606615,
+            0.0700000003
+          ],
+          "aabb_full_m": [
+            5.167250634,
+            5.63721323,
+            0.1400000006
+          ],
+          "world_aabb_m": [
+            [
+              -3.2025441205,
+              -5.63721327,
+              -0.13999999874000002
+            ],
+            [
+              1.9647065135000001,
+              -3.999999975690116e-08,
+              1.8600000012414242e-09
+            ]
+          ],
+          "type": "mjGEOM_BOX",
+          "size_raw": [
+            2.583625317,
+            2.818606615,
+            0.0700000003
+          ],
+          "collision_enabled": true
+        },
+        "runner_anchor_m": [
+          -0.6189188034999998,
+          -2.818606655,
+          1.8600000012414242e-09
+        ],
+        "web_object_ids": [
+          "geom:usd_visual_151",
+          "geom:floor"
+        ],
+        "ue_to_raw_m": 6.452862598139291e-08,
+        "ue_to_inspection_m": 6.452862598139291e-08,
+        "ue_to_runner_m": 6.413009382452028e-08,
+        "status": "within_5mm",
+        "first_deviation": "低于 5 mm 对照阈值"
+      },
+      {
+        "id": "rear-wall",
+        "anchor": "center",
+        "ue_actor": "RLE_rear_wall",
+        "usd_prim": "/Root/RLE_room/RLE_rear_wall",
+        "runner_body": null,
+        "ue": {
+          "anchor_m": [
+            -0.6189188173613536,
+            0.065,
+            1.3
+          ],
+          "bounds_m": [
+            [
+              -3.3325443056426036,
+              -0.0,
+              0.0
+            ],
+            [
+              2.0947066709198965,
+              0.13,
+              2.6
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.6189188173613536,
+              0.065,
+              1.3,
+              1.0
+            ]
+          ]
+        },
+        "usd_raw": {
+          "anchor_m": [
+            -0.61891880352744,
+            0.06499999854713678,
+            1.2999999709427357
+          ],
+          "bounds_m": [
+            [
+              -3.332544234588231,
+              9.313225746154785e-10,
+              1.862645149230957e-08
+            ],
+            [
+              2.094706627533351,
+              0.129999996162951,
+              2.59999992325902
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "usd_inspection": {
+          "anchor_m": [
+            -0.61891880352744,
+            0.06499999854713678,
+            1.2999999709427357
+          ],
+          "bounds_m": [
+            [
+              -3.332544234588231,
+              9.313225746154785e-10,
+              1.862645149230957e-08
+            ],
+            [
+              2.094706627533351,
+              0.129999996162951,
+              2.59999992325902
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "runner_visual_geoms": [
+          {
+            "geom": "usd_visual_154",
+            "web_object_id": "geom:usd_visual_154",
+            "body": "world",
+            "world_m": [
+              -0.6189188957214358,
+              0.06499999808147551,
+              1.2999999616295104
+            ],
+            "world_rotation": [
+              [
+                0.0,
+                0.0,
+                1.0000000000000027
+              ],
+              [
+                1.0000000000000027,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0000000000000027,
+                0.0
+              ]
+            ],
+            "local_m": [
+              -0.6189188957214358,
+              0.06499999808147551,
+              1.2999999616295104
+            ],
+            "local_quat_wxyz": [
+              0.5000000000000007,
+              0.5000000000000007,
+              0.5000000000000007,
+              0.5000000000000007
+            ],
+            "local_aabb_center_m": [
+              -1.3877787807814457e-17,
+              -4.440892098500626e-16,
+              0.0
+            ],
+            "aabb_half_m": [
+              0.06499999715015309,
+              1.299999943003062,
+              2.713625431060798
+            ],
+            "aabb_full_m": [
+              0.12999999430030618,
+              2.599999886006124,
+              5.427250862121596
+            ],
+            "world_aabb_m": [
+              [
+                -3.3325443267822408,
+                9.313222415485711e-10,
+                1.8626444386882213e-08
+              ],
+              [
+                2.0947065353393697,
+                0.12999999523162875,
+                2.5999999046325755
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.0649999971501531,
+              1.2999999430030624,
+              2.713625431060798
+            ],
+            "collision_enabled": false
+          }
+        ],
+        "runner_visual_anchor_m": [
+          -0.6189188957214355,
+          0.0649999980814755,
+          1.29999996162951
+        ],
+        "runner_collision": {
+          "geom": "back_wall",
+          "web_object_id": "geom:back_wall",
+          "body": "world",
+          "world_m": [
+            -0.6189188035,
+            0.06499999855,
+            1.299999971
+          ],
+          "world_rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "local_m": [
+            -0.6189188035,
+            0.06499999855,
+            1.299999971
+          ],
+          "local_quat_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_aabb_center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aabb_half_m": [
+            2.713625431,
+            0.06499999762,
+            1.299999952
+          ],
+          "aabb_full_m": [
+            5.427250862,
+            0.12999999524,
+            2.599999904
+          ],
+          "world_aabb_m": [
+            [
+              -3.3325442345000003,
+              9.299999936818182e-10,
+              1.9000000017754815e-08
+            ],
+            [
+              2.0947066275,
+              0.12999999617,
+              2.5999999230000004
+            ]
+          ],
+          "type": "mjGEOM_BOX",
+          "size_raw": [
+            2.713625431,
+            0.06499999762,
+            1.299999952
+          ],
+          "collision_enabled": true
+        },
+        "runner_anchor_m": [
+          -0.6189188035000002,
+          0.06499999855,
+          1.299999971
+        ],
+        "web_object_ids": [
+          "geom:usd_visual_154",
+          "geom:back_wall"
+        ],
+        "ue_to_raw_m": 3.2215098773852516e-08,
+        "ue_to_inspection_m": 3.2215098773852516e-08,
+        "ue_to_runner_m": 3.217513971324519e-08,
+        "status": "within_5mm",
+        "first_deviation": "低于 5 mm 对照阈值"
+      },
+      {
+        "id": "entrance-wall",
+        "anchor": "center",
+        "ue_actor": "RLE_front_wall_left",
+        "usd_prim": "/Root/RLE_room/RLE_front_wall_left",
+        "runner_body": null,
+        "ue": {
+          "anchor_m": [
+            -2.87855961018573,
+            -4.852213435173035,
+            1.3
+          ],
+          "bounds_m": [
+            [
+              -3.2025444048024294,
+              -4.9272134351730354,
+              0.0
+            ],
+            [
+              -2.5545748155690307,
+              -4.777213435173035,
+              2.6
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.87855961018573,
+              -4.852213435173035,
+              1.3,
+              1.0
+            ]
+          ]
+        },
+        "usd_raw": {
+          "anchor_m": [
+            -2.878559545844909,
+            -4.852213326717614,
+            1.2999999709427357
+          ],
+          "bounds_m": [
+            [
+              -3.2025443476141655,
+              -4.927213322247265,
+              1.862645149230957e-08
+            ],
+            [
+              -2.5545747440756523,
+              -4.777213331187962,
+              2.59999992325902
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "usd_inspection": {
+          "anchor_m": [
+            -2.878559545844909,
+            -4.852213326717614,
+            1.2999999709427357
+          ],
+          "bounds_m": [
+            [
+              -3.2025443476141655,
+              -4.927213322247265,
+              1.862645149230957e-08
+            ],
+            [
+              -2.5545747440756523,
+              -4.777213331187962,
+              2.59999992325902
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "runner_visual_geoms": [
+          {
+            "geom": "usd_visual_155",
+            "web_object_id": "geom:usd_visual_155",
+            "body": "world",
+            "world_m": [
+              -2.8785595893859863,
+              -4.852213144302369,
+              1.2999999616295097
+            ],
+            "world_rotation": [
+              [
+                0.0,
+                -1.0000000000000013,
+                0.0
+              ],
+              [
+                1.0000000000000013,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0000000000000013
+              ]
+            ],
+            "local_m": [
+              -2.8785595893859863,
+              -4.852213144302369,
+              1.2999999616295097
+            ],
+            "local_quat_wxyz": [
+              0.707106781186548,
+              0.0,
+              0.0,
+              0.707106781186548
+            ],
+            "local_aabb_center_m": [
+              8.881784197001252e-16,
+              0.0,
+              2.220446049250313e-16
+            ],
+            "aabb_half_m": [
+              0.07500004768371592,
+              0.3239848613739018,
+              1.2999999430030602
+            ],
+            "aabb_full_m": [
+              0.15000009536743183,
+              0.6479697227478036,
+              2.5999998860061204
+            ],
+            "world_aabb_m": [
+              [
+                -3.2025444507598886,
+                -4.927213191986084,
+                1.862644793959589e-08
+              ],
+              [
+                -2.554574728012084,
+                -4.777213096618652,
+                2.599999904632572
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.0750000476837168,
+              0.3239848613739018,
+              1.2999999430030604
+            ],
+            "collision_enabled": false
+          }
+        ],
+        "runner_visual_anchor_m": [
+          -2.8785595893859863,
+          -4.852213144302368,
+          1.29999996162951
+        ],
+        "runner_collision": {
+          "geom": "front_wall_left",
+          "web_object_id": "geom:front_wall_left",
+          "body": "world",
+          "world_m": [
+            -2.878559546,
+            -4.852213327,
+            1.299999971
+          ],
+          "world_rotation": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "local_m": [
+            -2.878559546,
+            -4.852213327,
+            1.299999971
+          ],
+          "local_quat_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "local_aabb_center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aabb_half_m": [
+            0.3239848018,
+            0.07499999553,
+            1.299999952
+          ],
+          "aabb_full_m": [
+            0.6479696036,
+            0.14999999106,
+            2.599999904
+          ],
+          "world_aabb_m": [
+            [
+              -3.2025443478,
+              -4.92721332253,
+              1.9000000017754815e-08
+            ],
+            [
+              -2.5545747442,
+              -4.7772133314700005,
+              2.5999999230000004
+            ]
+          ],
+          "type": "mjGEOM_BOX",
+          "size_raw": [
+            0.3239848018,
+            0.07499999553,
+            1.299999952
+          ],
+          "collision_enabled": true
+        },
+        "runner_anchor_m": [
+          -2.878559546,
+          -4.852213327,
+          1.299999971
+        ],
+        "web_object_ids": [
+          "geom:usd_visual_155",
+          "geom:front_wall_left"
+        ],
+        "ue_to_raw_m": 1.2940882633885494e-07,
+        "ue_to_inspection_m": 1.2940882633885494e-07,
+        "ue_to_runner_m": 1.2908219643643583e-07,
+        "status": "within_5mm",
+        "first_deviation": "低于 5 mm 对照阈值"
+      },
+      {
+        "id": "drawer-handle",
+        "anchor": "visual grasp shaft center paired with collision shaft center",
+        "ue_actor": "RLE_bedside_drawer_handle",
+        "usd_prim": "/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle",
+        "runner_body": "bedside_drawer",
+        "ue": {
+          "anchor_m": [
+            1.0327186649997968,
+            -0.44799458343273013,
+            0.43812045504761776
+          ],
+          "bounds_m": [
+            [
+              0.9747292866197222,
+              -0.4519961925165785,
+              0.4328834665677266
+            ],
+            [
+              1.0907080902543658,
+              -0.42199099260736833,
+              0.44335746654483843
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.032718688437044,
+              -0.4369935925619734,
+              0.4381204665562825,
+              1.0
+            ]
+          ]
+        },
+        "usd_raw": {
+          "anchor_m": [
+            1.0327186649997968,
+            -0.44799458343273013,
+            0.43812045504761776
+          ],
+          "bounds_m": [
+            [
+              0.9747292654738118,
+              -0.4519961827117576,
+              0.43288345670046524
+            ],
+            [
+              1.0907080652341534,
+              -0.4219909828770532,
+              0.44335745682658867
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0327186653539826,
+              -0.4369935827944054,
+              0.43812045676352696,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.015009973846776346,
+              0.07205293133166003,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "usd_inspection": {
+          "anchor_m": [
+            1.0327186649997968,
+            -0.44799458343273013,
+            0.43812045504761776
+          ],
+          "bounds_m": [
+            [
+              0.9747292654738118,
+              -0.4519961827117576,
+              0.43288345670046524
+            ],
+            [
+              1.0907080652341534,
+              -0.4219909828770532,
+              0.44335745682658867
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              1.0327186653539826,
+              -0.4369935827944054,
+              0.43812045676352696,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              -0.015009973846776346,
+              0.07205293133166003,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "runner_visual_geoms": [
+          {
+            "geom": "usd_visual_111",
+            "web_object_id": "geom:usd_visual_111",
+            "body": "bedside_drawer",
+            "world_m": [
+              1.0327186900922742,
+              -0.4438757208251534,
+              0.43811667606139404
+            ],
+            "world_rotation": [
+              [
+                6.489941927756426e-07,
+                1.8139318878502837e-07,
+                0.9999999999997777
+              ],
+              [
+                -0.00018085416033745028,
+                -0.9999999836458744,
+                1.8151055911834295e-07
+              ],
+              [
+                0.9999999836456803,
+                -0.00018085416045520851,
+                -6.489613765814362e-07
+              ]
+            ],
+            "local_m": [
+              2.5092274295246346e-08,
+              -0.021892111825153424,
+              0.07204915060739402
+            ],
+            "local_quat_wxyz": [
+              -6.400575479797999e-05,
+              0.70710700774378,
+              -6.387744894692515e-05,
+              0.7071065488471857
+            ],
+            "local_aabb_center_m": [
+              -1.7900296860528728e-07,
+              -0.00688238539744577,
+              -2.584234354285897e-08
+            ],
+            "aabb_half_m": [
+              0.005237034084751537,
+              0.015003309022190893,
+              0.05798940293038184
+            ],
+            "aabb_full_m": [
+              0.010474068169503074,
+              0.030006618044381785,
+              0.11597880586076369
+            ],
+            "world_aabb_m": [
+              [
+                0.974729253950725,
+                -0.4519976019498102,
+                0.4328779567236347
+              ],
+              [
+                1.0907080720520683,
+                -0.42198906906597844,
+                0.4433575268093215
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.005237213087720143,
+              0.021885694419636663,
+              0.057989428772725386
+            ],
+            "collision_enabled": false
+          }
+        ],
+        "runner_visual_anchor_m": [
+          1.0327186630013967,
+          -0.4369933355078943,
+          0.4381177417664781
+        ],
+        "runner_collision": {
+          "geom": "drawer_handle",
+          "web_object_id": "geom:drawer_handle",
+          "body": "bedside_drawer",
+          "world_m": [
+            1.0327186653539826,
+            -0.44799458274,
+            0.438120456764
+          ],
+          "world_rotation": [
+            [
+              0.0,
+              0.0,
+              1.0000000000000004
+            ],
+            [
+              0.0,
+              1.0000000000000004,
+              0.0
+            ],
+            [
+              -1.0000000000000004,
+              0.0,
+              0.0
+            ]
+          ],
+          "local_m": [
+            3.53982621e-10,
+            -0.02601097374,
+            0.07205293131
+          ],
+          "local_quat_wxyz": [
+            0.7071067811865477,
+            0.0,
+            0.7071067811865477,
+            0.0
+          ],
+          "local_aabb_center_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "aabb_half_m": [
+            0.004001600202,
+            0.004001600202,
+            0.05798939988
+          ],
+          "aabb_full_m": [
+            0.008003200404,
+            0.008003200404,
+            0.11597879976
+          ],
+          "world_aabb_m": [
+            [
+              0.9747292654739825,
+              -0.451996182942,
+              0.434118856562
+            ],
+            [
+              1.0907080652339827,
+              -0.44399298253799996,
+              0.44212205696600004
+            ]
+          ],
+          "type": "mjGEOM_CYLINDER",
+          "size_raw": [
+            0.004001600202,
+            0.05798939988,
+            0.0
+          ],
+          "collision_enabled": true
+        },
+        "runner_anchor_m": [
+          1.0327186653539826,
+          -0.44799458274,
+          0.438120456764
+        ],
+        "web_object_ids": [
+          "geom:usd_visual_111",
+          "geom:drawer_handle",
+          "body:bedside_drawer"
+        ],
+        "ue_to_raw_m": 2.6909685487076062e-08,
+        "ue_to_inspection_m": 2.6909685487076062e-08,
+        "ue_to_runner_m": 1.8844868518221922e-09,
+        "status": "within_5mm",
+        "whole_actor_aabb_to_shaft_m": 1.8844868518221922e-09,
+        "first_deviation": "低于 5 mm 对照阈值"
+      },
+      {
+        "id": "entrance-hinge",
+        "anchor": "hinge",
+        "ue_actor": "RLE_entrance_door",
+        "usd_prim": "/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door",
+        "runner_body": "entrance_door",
+        "ue": {
+          "anchor_m": [
+            -2.4965444306524036,
+            -4.869713433533907,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -2.502739230790877,
+              -4.941564138978721,
+              0.00800000011920929
+            ],
+            [
+              -1.5900497559697864,
+              -4.756862734407187,
+              2.107999725341797
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.4965444306524036,
+              -4.869713433533907,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        "usd_raw": {
+          "anchor_m": [
+            -2.496544374850287,
+            -4.86971332468733,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -2.5027391749887604,
+              -4.941564027312098,
+              0.00800000037997961
+            ],
+            [
+              -1.590049697783484,
+              -4.756862629297076,
+              2.107999563217163
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.496544374850287,
+              -4.86971332468733,
+              0.0,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.45399998603761205,
+              -0.05249999718740586,
+              0.0,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "usd_inspection": {
+          "anchor_m": [
+            -2.496544374850287,
+            -4.86971332468733,
+            0.0
+          ],
+          "bounds_m": [
+            [
+              -2.5027391749887604,
+              -4.941564027312098,
+              0.00800000037997961
+            ],
+            [
+              -1.590049697783484,
+              -4.756862629297076,
+              2.107999563217163
+            ]
+          ],
+          "world_matrix_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -2.496544374850287,
+              -4.86971332468733,
+              0.0,
+              1.0
+            ]
+          ],
+          "local_to_parent_usd_row_major": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              -0.45399998603761205,
+              -0.05249999718740586,
+              0.0,
+              1.0
+            ]
+          ],
+          "world_scale_determinant": 1.0
+        },
+        "runner_visual_geoms": [
+          {
+            "geom": "usd_visual_149",
+            "web_object_id": "geom:usd_visual_149",
+            "body": "entrance_door",
+            "world_m": [
+              -2.043438088658925,
+              -4.849630631134231,
+              1.0852704978739114
+            ],
+            "world_rotation": [
+              [
+                0.0006920286412483434,
+                -0.9999993768889701,
+                -0.0008759669134391227
+              ],
+              [
+                0.9999997605472497,
+                0.0006920295526657294,
+                -7.373730063237483e-07
+              ],
+              [
+                1.343567538115791e-06,
+                -0.0008759661934031954,
+                0.9999996163406388
+              ]
+            ],
+            "local_m": [
+              0.4530881490440251,
+              0.020487813708780694,
+              1.0852704978739114
+            ],
+            "local_quat_wxyz": [
+              0.7070352626107016,
+              -0.0003091944823005039,
+              -0.00031020711339894063,
+              0.7071781568991907
+            ],
+            "local_aabb_center_m": [
+              -0.0013295662759379382,
+              0.0033466424838140274,
+              -0.02726970382608107
+            ],
+            "aabb_half_m": [
+              0.025297049908945914,
+              0.45670582839163854,
+              1.0503914003598056
+            ],
+            "aabb_full_m": [
+              0.05059409981789183,
+              0.9134116567832771,
+              2.100782800719611
+            ],
+            "world_aabb_m": [
+              [
+                -2.5044049200062135,
+                -4.87657173332024,
+                0.0072067809564599905
+              ],
+              [
+                -1.5891186035879103,
+                -4.825343988696472,
+                2.1087889613996764
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.026626616184883854,
+              0.4600524708754526,
+              1.0776611041858866
+            ],
+            "collision_enabled": false
+          },
+          {
+            "geom": "usd_visual_150",
+            "web_object_id": "geom:usd_visual_150",
+            "body": "entrance_door",
+            "world_m": [
+              -1.6886480797626349,
+              -4.849935769822023,
+              1.0192418975576203
+            ],
+            "world_rotation": [
+              [
+                -0.02930147546125772,
+                -0.9995702207447805,
+                -0.0008929367450292158
+              ],
+              [
+                2.6431266746729243e-05,
+                0.0008925455114749958,
+                -0.9999996013318728
+              ],
+              [
+                0.9995706192346732,
+                -0.02930148738114252,
+                2.6700673405599673e-07
+              ]
+            ],
+            "local_m": [
+              0.8078782889524464,
+              0.02049989722768341,
+              1.0192418975576203
+            ],
+            "local_quat_wxyz": [
+              0.4926199338294655,
+              0.49262039858610823,
+              -0.5072721255830035,
+              0.507272840094186
+            ],
+            "local_aabb_center_m": [
+              -0.0001835495912248762,
+              0.01805947515834542,
+              -7.952455645388046e-08
+            ],
+            "aabb_half_m": [
+              0.018987969207736825,
+              0.06918079265566612,
+              0.09235069900744435
+            ],
+            "aabb_full_m": [
+              0.03797593841547365,
+              0.13836158531133225,
+              0.1847013980148887
+            ],
+            "world_aabb_m": [
+              [
+                -1.776484314020839,
+                -4.942332487317663,
+                0.9975223163753134
+              ],
+              [
+                -1.6369045159558477,
+                -4.7575066651732465,
+                1.0395361982158382
+              ]
+            ],
+            "type": "mjGEOM_MESH",
+            "size_raw": [
+              0.0191715187989617,
+              0.08724026781401155,
+              0.0923507785320008
+            ],
+            "collision_enabled": false
+          }
+        ],
+        "runner_visual_anchor_m": null,
+        "runner_collision": null,
+        "runner_anchor_m": [
+          -2.496544375,
+          -4.869713325,
+          0.0
+        ],
+        "web_object_ids": [
+          "geom:usd_visual_149",
+          "geom:usd_visual_150",
+          "body:entrance_door"
+        ],
+        "ue_to_raw_m": 1.2231702077746151e-07,
+        "ue_to_inspection_m": 1.2231702077746151e-07,
+        "ue_to_runner_m": 1.21970484276319e-07,
+        "status": "within_5mm",
+        "first_deviation": "低于 5 mm 对照阈值"
+      },
+      {
+        "id": "robot-base",
+        "anchor": "native robot base frame",
+        "ue_actor": null,
+        "usd_prim": null,
+        "runner_body": "robot0_base_link",
+        "web_object_ids": [
+          "body:robot0_base_link"
+        ],
+        "runner_anchor_m": [
+          1.03272,
+          -1.64,
+          -5.208890246174991e-05
+        ],
+        "status": "benchmark-only",
+        "first_deviation": "无对应 UE/原始 USD 锚点"
+      }
+    ],
+    "robot": {
+      "body": "robot0_base_link",
+      "web_object_id": "body:robot0_base_link",
+      "expected_planar_xyyaw_rad": [
+        1.03272,
+        -1.64,
+        1.5707963267948966
+      ],
+      "expected_reference": "benchmark task episode, native MuJoCo world",
+      "compiled_qpos0": {
+        "xyz_m": [
+          0.0,
+          0.0,
+          -5.208890246174991e-05
+        ],
+        "quat_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_deg": 0.0
+      },
+      "reset_before_step": {
+        "xyz_m": [
+          1.03272,
+          -1.64,
+          -5.208890246174991e-05
+        ],
+        "quat_wxyz": [
+          0.7071067811865476,
+          0.0,
+          0.0,
+          0.7071067811865475
+        ],
+        "yaw_deg": 89.99999999999999
+      },
+      "reset_time_s": 0.0,
+      "initial_contacts": 1230,
+      "last_reset_writer": "simulation/environment.py create_environment → MujocoBackend.reset(base_pose_world=base_radians(spec))",
+      "first_physics_step": {
+        "xyz_m": [
+          1.03272,
+          -1.64,
+          -5.208890246174991e-05
+        ],
+        "quat_wxyz": [
+          0.7071067811865476,
+          0.0,
+          0.0,
+          0.7071067811865475
+        ],
+        "yaw_deg": 89.99999999999999
+      },
+      "first_step_time_s": 0.001,
+      "first_step_contacts": 1230,
+      "first_step_translation_m": 0.0
+    },
+    "probe": {
+      "geom": "drawer_handle",
+      "status": "contact",
+      "probe_radius_m": 0.01,
+      "approach_axis": [
+        -1.0000000000000004,
+        -0.0,
+        -0.0
+      ],
+      "first_probe_center_m": [
+        1.1007080552338369,
+        -0.44799458274,
+        0.438120456764
+      ],
+      "first_contact_world_m": [
+        1.0907080602339099,
+        -0.44799458274,
+        0.438120456764
+      ],
+      "distance_m": -1.0000145813857109e-08,
+      "bracket_m": [
+        0.06798939987985422,
+        0.06798939988288086
+      ],
+      "method": "MuJoCo narrowphase using an isolated copy of the compiled primitive at the runner world pose"
+    },
+    "backend": "native",
+    "before": {
+      "robot": {
+        "body": "robot0_base_link",
+        "web_object_id": "body:robot0_base_link",
+        "expected_planar_xyyaw_rad": [
+          1.85,
+          1.8,
+          1.5707963267948966
+        ],
+        "expected_reference": "benchmark task episode, native MuJoCo world",
+        "compiled_qpos0": {
+          "xyz_m": [
+            0.0,
+            0.0,
+            -5.208890246174991e-05
+          ],
+          "quat_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "yaw_deg": 0.0
+        },
+        "reset_before_step": {
+          "xyz_m": [
+            1.85,
+            1.8,
+            -5.208890246174991e-05
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.0,
+            0.0,
+            0.7071067811865475
+          ],
+          "yaw_deg": 89.99999999999999
+        },
+        "reset_time_s": 0.0,
+        "initial_contacts": 135,
+        "last_reset_writer": "simulation/environment.py create_environment → MujocoBackend.reset(base_pose_world=base_radians(spec))",
+        "first_physics_step": {
+          "xyz_m": [
+            1.85,
+            1.8,
+            -5.208890246174991e-05
+          ],
+          "quat_wxyz": [
+            0.7071067811865476,
+            0.0,
+            0.0,
+            0.7071067811865475
+          ],
+          "yaw_deg": 89.99999999999999
+        },
+        "first_step_time_s": 0.001,
+        "first_step_contacts": 135,
+        "first_step_translation_m": 0.0
+      },
+      "objects": [
+        {
+          "id": "floor",
+          "anchor": "top",
+          "ue_actor": "RLE_floor",
+          "usd_prim": "/Root/RLE_room/RLE_floor",
+          "runner_body": null,
+          "ue": {
+            "anchor_m": [
+              -0.6189188173613537,
+              -2.8186067175865177,
+              0.0
+            ],
+            "bounds_m": [
+              [
+                -3.2025443056426037,
+                -5.63721328496933,
+                -0.14
+              ],
+              [
+                1.9647066709198964,
+                -1.5020370540241858e-07,
+                0.0
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.6189188173613536,
+                -2.8186067175865177,
+                -0.07,
+                1.0
+              ]
+            ]
+          },
+          "usd_raw": {
+            "anchor_m": [
+              -0.61891880352744,
+              -2.818606654585748,
+              1.862645149230957e-09
+            ],
+            "bounds_m": [
+              [
+                -3.202544120147313,
+                -5.6372132696522765,
+                -0.1399999987334013
+              ],
+              [
+                1.964706513092433,
+                -3.9519219896533286e-08,
+                1.862645149230957e-09
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                -2.818606654585748,
+                -0.06999999843537807,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                -2.818606654585748,
+                -0.06999999843537807,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "usd_inspection": {
+            "anchor_m": [
+              -0.61891880352744,
+              -2.818606654585748,
+              1.862645149230957e-09
+            ],
+            "bounds_m": [
+              [
+                -3.202544120147313,
+                -5.6372132696522765,
+                -0.1399999987334013
+              ],
+              [
+                1.964706513092433,
+                -3.9519219896533286e-08,
+                1.862645149230957e-09
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                -2.818606654585748,
+                -0.06999999843537807,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                -2.818606654585748,
+                -0.06999999843537807,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "runner_visual_geoms": [
+            {
+              "geom": "usd_visual_151",
+              "web_object_id": "geom:usd_visual_151",
+              "body": "world",
+              "world_m": [
+                -0.6189188361167908,
+                -2.818606634826139,
+                -0.06999999936670066
+              ],
+              "world_rotation": [
+                [
+                  0.0,
+                  -1.0000000000000027,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0000000000000027
+                ],
+                [
+                  1.0000000000000027,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "local_m": [
+                -0.6189188361167908,
+                -2.818606634826139,
+                -0.06999999936670066
+              ],
+              "local_quat_wxyz": [
+                0.5000000000000007,
+                0.5000000000000007,
+                -0.5000000000000007,
+                0.5000000000000007
+              ],
+              "local_aabb_center_m": [
+                1.3877787807814457e-17,
+                0.0,
+                0.0
+              ],
+              "aabb_half_m": [
+                0.07000000122934598,
+                2.583625376224525,
+                2.818606595306925
+              ],
+              "aabb_full_m": [
+                0.14000000245869196,
+                5.16725075244905,
+                5.63721319061385
+              ],
+              "world_aabb_m": [
+                [
+                  -3.202544212341323,
+                  -5.637213230133072,
+                  -0.1400000005960468
+                ],
+                [
+                  1.9647065401077413,
+                  -3.951920657385699e-08,
+                  1.86264551005344e-09
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.07000000122934599,
+                2.583625376224525,
+                2.818606595306925
+              ],
+              "collision_enabled": false
+            }
+          ],
+          "runner_visual_anchor_m": [
+            -0.6189188361167908,
+            -2.818606634826139,
+            1.86264551005344e-09
+          ],
+          "runner_collision": {
+            "geom": "floor",
+            "web_object_id": "geom:floor",
+            "body": "world",
+            "world_m": [
+              -0.125,
+              2.7,
+              -0.07
+            ],
+            "world_rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "local_m": [
+              -0.125,
+              2.7,
+              -0.07
+            ],
+            "local_quat_wxyz": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "local_aabb_center_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "aabb_half_m": [
+              2.815,
+              2.84,
+              0.07
+            ],
+            "aabb_full_m": [
+              5.63,
+              5.68,
+              0.14
+            ],
+            "world_aabb_m": [
+              [
+                -2.94,
+                -0.13999999999999968,
+                -0.14
+              ],
+              [
+                2.69,
+                5.54,
+                0.0
+              ]
+            ],
+            "type": "mjGEOM_BOX",
+            "size_raw": [
+              2.815,
+              2.84,
+              0.07
+            ],
+            "collision_enabled": true
+          },
+          "runner_anchor_m": [
+            -0.125,
+            2.7,
+            0.0
+          ],
+          "web_object_ids": [
+            "geom:usd_visual_151",
+            "geom:floor"
+          ],
+          "ue_to_raw_m": 6.452862598139291e-08,
+          "ue_to_inspection_m": 6.452862598139291e-08,
+          "ue_to_runner_m": 5.54066565509368,
+          "status": "review",
+          "first_deviation": "USD → runner",
+          "source_to_review": "src/mm_benchmark/simulation/scenes/usd_visual_model.py"
+        },
+        {
+          "id": "rear-wall",
+          "anchor": "center",
+          "ue_actor": "RLE_rear_wall",
+          "usd_prim": "/Root/RLE_room/RLE_rear_wall",
+          "runner_body": null,
+          "ue": {
+            "anchor_m": [
+              -0.6189188173613536,
+              0.065,
+              1.3
+            ],
+            "bounds_m": [
+              [
+                -3.3325443056426036,
+                -0.0,
+                0.0
+              ],
+              [
+                2.0947066709198965,
+                0.13,
+                2.6
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.6189188173613536,
+                0.065,
+                1.3,
+                1.0
+              ]
+            ]
+          },
+          "usd_raw": {
+            "anchor_m": [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357
+            ],
+            "bounds_m": [
+              [
+                -3.332544234588231,
+                9.313225746154785e-10,
+                1.862645149230957e-08
+              ],
+              [
+                2.094706627533351,
+                0.129999996162951,
+                2.59999992325902
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                0.06499999854713678,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                0.06499999854713678,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "usd_inspection": {
+            "anchor_m": [
+              -0.61891880352744,
+              0.06499999854713678,
+              1.2999999709427357
+            ],
+            "bounds_m": [
+              [
+                -3.332544234588231,
+                9.313225746154785e-10,
+                1.862645149230957e-08
+              ],
+              [
+                2.094706627533351,
+                0.129999996162951,
+                2.59999992325902
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                0.06499999854713678,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.61891880352744,
+                0.06499999854713678,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "runner_visual_geoms": [
+            {
+              "geom": "usd_visual_154",
+              "web_object_id": "geom:usd_visual_154",
+              "body": "world",
+              "world_m": [
+                -0.6189188957214358,
+                0.06499999808147551,
+                1.2999999616295104
+              ],
+              "world_rotation": [
+                [
+                  0.0,
+                  0.0,
+                  1.0000000000000027
+                ],
+                [
+                  1.0000000000000027,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0000000000000027,
+                  0.0
+                ]
+              ],
+              "local_m": [
+                -0.6189188957214358,
+                0.06499999808147551,
+                1.2999999616295104
+              ],
+              "local_quat_wxyz": [
+                0.5000000000000007,
+                0.5000000000000007,
+                0.5000000000000007,
+                0.5000000000000007
+              ],
+              "local_aabb_center_m": [
+                -1.3877787807814457e-17,
+                -4.440892098500626e-16,
+                0.0
+              ],
+              "aabb_half_m": [
+                0.06499999715015309,
+                1.299999943003062,
+                2.713625431060798
+              ],
+              "aabb_full_m": [
+                0.12999999430030618,
+                2.599999886006124,
+                5.427250862121596
+              ],
+              "world_aabb_m": [
+                [
+                  -3.3325443267822408,
+                  9.313222415485711e-10,
+                  1.8626444386882213e-08
+                ],
+                [
+                  2.0947065353393697,
+                  0.12999999523162875,
+                  2.5999999046325755
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.0649999971501531,
+                1.2999999430030624,
+                2.713625431060798
+              ],
+              "collision_enabled": false
+            }
+          ],
+          "runner_visual_anchor_m": [
+            -0.6189188957214355,
+            0.0649999980814755,
+            1.29999996162951
+          ],
+          "runner_collision": {
+            "geom": "back_wall",
+            "web_object_id": "geom:back_wall",
+            "body": "world",
+            "world_m": [
+              -0.125,
+              5.47,
+              1.45
+            ],
+            "world_rotation": [
+              [
+                1.0000000000000002,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                0.0,
+                1.0000000000000002,
+                0.0
+              ]
+            ],
+            "local_m": [
+              -0.125,
+              5.47,
+              1.45
+            ],
+            "local_quat_wxyz": [
+              0.7071067811865476,
+              0.7071067811865476,
+              0.0,
+              0.0
+            ],
+            "local_aabb_center_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "aabb_half_m": [
+              2.815,
+              1.45,
+              0.07
+            ],
+            "aabb_full_m": [
+              5.63,
+              2.9,
+              0.14
+            ],
+            "world_aabb_m": [
+              [
+                -2.9400000000000004,
+                5.3999999999999995,
+                -2.220446049250313e-16
+              ],
+              [
+                2.6900000000000004,
+                5.54,
+                2.9000000000000004
+              ]
+            ],
+            "type": "mjGEOM_BOX",
+            "size_raw": [
+              2.815,
+              1.45,
+              0.07
+            ],
+            "collision_enabled": true
+          },
+          "runner_anchor_m": [
+            -0.125,
+            5.47,
+            1.4500000000000002
+          ],
+          "web_object_ids": [
+            "geom:usd_visual_154",
+            "geom:back_wall"
+          ],
+          "ue_to_raw_m": 3.2215098773852516e-08,
+          "ue_to_inspection_m": 3.2215098773852516e-08,
+          "ue_to_runner_m": 5.429593060086882,
+          "status": "review",
+          "first_deviation": "USD → runner",
+          "source_to_review": "src/mm_benchmark/simulation/scenes/usd_visual_model.py"
+        },
+        {
+          "id": "entrance-wall",
+          "anchor": "center",
+          "ue_actor": "RLE_front_wall_left",
+          "usd_prim": "/Root/RLE_room/RLE_front_wall_left",
+          "runner_body": null,
+          "ue": {
+            "anchor_m": [
+              -2.87855961018573,
+              -4.852213435173035,
+              1.3
+            ],
+            "bounds_m": [
+              [
+                -3.2025444048024294,
+                -4.9272134351730354,
+                0.0
+              ],
+              [
+                -2.5545748155690307,
+                -4.777213435173035,
+                2.6
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.87855961018573,
+                -4.852213435173035,
+                1.3,
+                1.0
+              ]
+            ]
+          },
+          "usd_raw": {
+            "anchor_m": [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357
+            ],
+            "bounds_m": [
+              [
+                -3.2025443476141655,
+                -4.927213322247265,
+                1.862645149230957e-08
+              ],
+              [
+                -2.5545747440756523,
+                -4.777213331187962,
+                2.59999992325902
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.878559545844909,
+                -4.852213326717614,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.878559545844909,
+                -4.852213326717614,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "usd_inspection": {
+            "anchor_m": [
+              -2.878559545844909,
+              -4.852213326717614,
+              1.2999999709427357
+            ],
+            "bounds_m": [
+              [
+                -3.2025443476141655,
+                -4.927213322247265,
+                1.862645149230957e-08
+              ],
+              [
+                -2.5545747440756523,
+                -4.777213331187962,
+                2.59999992325902
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.878559545844909,
+                -4.852213326717614,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.878559545844909,
+                -4.852213326717614,
+                1.2999999709427357,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "runner_visual_geoms": [
+            {
+              "geom": "usd_visual_155",
+              "web_object_id": "geom:usd_visual_155",
+              "body": "world",
+              "world_m": [
+                -2.8785595893859863,
+                -4.852213144302369,
+                1.2999999616295097
+              ],
+              "world_rotation": [
+                [
+                  0.0,
+                  -1.0000000000000013,
+                  0.0
+                ],
+                [
+                  1.0000000000000013,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0000000000000013
+                ]
+              ],
+              "local_m": [
+                -2.8785595893859863,
+                -4.852213144302369,
+                1.2999999616295097
+              ],
+              "local_quat_wxyz": [
+                0.707106781186548,
+                0.0,
+                0.0,
+                0.707106781186548
+              ],
+              "local_aabb_center_m": [
+                8.881784197001252e-16,
+                0.0,
+                2.220446049250313e-16
+              ],
+              "aabb_half_m": [
+                0.07500004768371592,
+                0.3239848613739018,
+                1.2999999430030602
+              ],
+              "aabb_full_m": [
+                0.15000009536743183,
+                0.6479697227478036,
+                2.5999998860061204
+              ],
+              "world_aabb_m": [
+                [
+                  -3.2025444507598886,
+                  -4.927213191986084,
+                  1.862644793959589e-08
+                ],
+                [
+                  -2.554574728012084,
+                  -4.777213096618652,
+                  2.599999904632572
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.0750000476837168,
+                0.3239848613739018,
+                1.2999999430030604
+              ],
+              "collision_enabled": false
+            }
+          ],
+          "runner_visual_anchor_m": [
+            -2.8785595893859863,
+            -4.852213144302368,
+            1.29999996162951
+          ],
+          "runner_collision": {
+            "geom": "front_wall_left",
+            "web_object_id": "geom:front_wall_left",
+            "body": "world",
+            "world_m": [
+              -2.3625,
+              -0.07,
+              1.45
+            ],
+            "world_rotation": [
+              [
+                1.0000000000000002,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                0.0,
+                1.0000000000000002,
+                0.0
+              ]
+            ],
+            "local_m": [
+              -2.3625,
+              -0.07,
+              1.45
+            ],
+            "local_quat_wxyz": [
+              0.7071067811865476,
+              0.7071067811865476,
+              0.0,
+              0.0
+            ],
+            "local_aabb_center_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "aabb_half_m": [
+              0.5775,
+              1.45,
+              0.07
+            ],
+            "aabb_full_m": [
+              1.155,
+              2.9,
+              0.14
+            ],
+            "world_aabb_m": [
+              [
+                -2.94,
+                -0.14,
+                -2.220446049250313e-16
+              ],
+              [
+                -1.7849999999999997,
+                1.3877787807814457e-17,
+                2.9000000000000004
+              ]
+            ],
+            "type": "mjGEOM_BOX",
+            "size_raw": [
+              0.5775,
+              1.45,
+              0.07
+            ],
+            "collision_enabled": true
+          },
+          "runner_anchor_m": [
+            -2.3625,
+            -0.07,
+            1.4500000000000002
+          ],
+          "web_object_ids": [
+            "geom:usd_visual_155",
+            "geom:front_wall_left"
+          ],
+          "ue_to_raw_m": 1.2940882633885494e-07,
+          "ue_to_inspection_m": 1.2940882633885494e-07,
+          "ue_to_runner_m": 4.812315748245799,
+          "status": "review",
+          "first_deviation": "USD → runner",
+          "source_to_review": "src/mm_benchmark/simulation/scenes/usd_visual_model.py"
+        },
+        {
+          "id": "drawer-handle",
+          "anchor": "center",
+          "ue_actor": "RLE_bedside_drawer_handle",
+          "usd_prim": "/Root/RLE_room/RLE_nightstand/RLE_bedside_drawer/RLE_bedside_drawer_handle",
+          "runner_body": "bedside_drawer",
+          "ue": {
+            "anchor_m": [
+              1.032718688437044,
+              -0.43699359256197345,
+              0.4381204665562825
+            ],
+            "bounds_m": [
+              [
+                0.9747292866197222,
+                -0.4519961925165785,
+                0.4328834665677266
+              ],
+              [
+                1.0907080902543658,
+                -0.42199099260736833,
+                0.44335746654483843
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.032718688437044,
+                -0.4369935925619734,
+                0.4381204665562825,
+                1.0
+              ]
+            ]
+          },
+          "usd_raw": {
+            "anchor_m": [
+              1.0327186653539826,
+              -0.4369935827944054,
+              0.43812045676352696
+            ],
+            "bounds_m": [
+              [
+                0.9747292654738118,
+                -0.4519961827117576,
+                0.43288345670046524
+              ],
+              [
+                1.0907080652341534,
+                -0.4219909828770532,
+                0.44335745682658867
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0327186653539826,
+                -0.4369935827944054,
+                0.43812045676352696,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.015009973846776346,
+                0.07205293133166003,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "usd_inspection": {
+            "anchor_m": [
+              1.0327186653539826,
+              -0.4369935827944054,
+              0.43812045676352696
+            ],
+            "bounds_m": [
+              [
+                0.9747292654738118,
+                -0.4519961827117576,
+                0.43288345670046524
+              ],
+              [
+                1.0907080652341534,
+                -0.4219909828770532,
+                0.44335745682658867
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                1.0327186653539826,
+                -0.4369935827944054,
+                0.43812045676352696,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                -0.015009973846776346,
+                0.07205293133166003,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "runner_visual_geoms": [
+            {
+              "geom": "usd_visual_111",
+              "web_object_id": "geom:usd_visual_111",
+              "body": "bedside_drawer",
+              "world_m": [
+                1.0327187028683242,
+                -0.4438756916886133,
+                0.4381166772031673
+              ],
+              "world_rotation": [
+                [
+                  6.418096030191833e-07,
+                  3.3011606438804555e-07,
+                  0.9999999999997443
+                ],
+                [
+                  -0.00018082192828190402,
+                  -0.9999999836516653,
+                  3.302321122412844e-07
+                ],
+                [
+                  0.9999999836515138,
+                  -0.00018082192849380307,
+                  -6.417499003319449e-07
+                ]
+              ],
+              "local_m": [
+                -1.2592812971316756,
+                -5.595875691688613,
+                -0.020448540188137077
+              ],
+              "local_quat_wxyz": [
+                -6.404694030531788e-05,
+                0.7071070051999155,
+                -6.381347196754428e-05,
+                0.7071065513930992
+              ],
+              "local_aabb_center_m": [
+                -1.7764103165838693e-07,
+                -0.006882389213537518,
+                -4.147904561144222e-08
+              ],
+              "aabb_half_m": [
+                0.005237031399520597,
+                0.015003444328256562,
+                0.05798942196533971
+              ],
+              "aabb_full_m": [
+                0.010474062799041194,
+                0.030006888656513124,
+                0.11597884393067942
+              ],
+              "world_aabb_m": [
+                [
+                  0.9747292288377973,
+                  -0.45199771275854433,
+                  0.4328779625687091
+                ],
+                [
+                  1.0907080893965573,
+                  -0.42198889235242304,
+                  0.4433575255294017
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.005237209040552255,
+                0.02188583354179408,
+                0.057989463444385325
+              ],
+              "collision_enabled": false
+            }
+          ],
+          "runner_visual_anchor_m": [
+            1.0327186591171773,
+            -0.4369933025554837,
+            0.4381177440490554
+          ],
+          "runner_collision": {
+            "geom": "drawer_handle",
+            "web_object_id": "geom:drawer_handle",
+            "body": "bedside_drawer",
+            "world_m": [
+              2.292,
+              4.8784,
+              0.4585652173913044
+            ],
+            "world_rotation": [
+              [
+                -3.673205103305044e-06,
+                0.0,
+                0.9999999999932537
+              ],
+              [
+                0.0,
+                0.9999999999999999,
+                0.0
+              ],
+              [
+                -0.9999999999932537,
+                0.0,
+                -3.673205103305044e-06
+              ]
+            ],
+            "local_m": [
+              0.0,
+              -0.2736,
+              0.0
+            ],
+            "local_quat_wxyz": [
+              0.7071054825112363,
+              0.0,
+              0.7071080798594735,
+              0.0
+            ],
+            "local_aabb_center_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "aabb_half_m": [
+              0.01,
+              0.01,
+              0.15
+            ],
+            "aabb_full_m": [
+              0.02,
+              0.02,
+              0.3
+            ],
+            "world_aabb_m": [
+              [
+                2.141999963268961,
+                4.8684,
+                0.4485646664106064
+              ],
+              [
+                2.442000036731039,
+                4.8884,
+                0.4685657683720024
+              ]
+            ],
+            "type": "mjGEOM_CYLINDER",
+            "size_raw": [
+              0.01,
+              0.15,
+              0.0
+            ],
+            "collision_enabled": true
+          },
+          "runner_anchor_m": [
+            2.292,
+            4.8784,
+            0.4585652173913044
+          ],
+          "web_object_ids": [
+            "geom:usd_visual_111",
+            "geom:drawer_handle",
+            "body:bedside_drawer"
+          ],
+          "ue_to_raw_m": 2.6909685487076062e-08,
+          "ue_to_inspection_m": 2.6909685487076062e-08,
+          "ue_to_runner_m": 5.462565006783654,
+          "status": "review",
+          "first_deviation": "USD → runner",
+          "source_to_review": "src/mm_benchmark/simulation/scenes/usd_visual_model.py"
+        },
+        {
+          "id": "entrance-hinge",
+          "anchor": "hinge",
+          "ue_actor": "RLE_entrance_door",
+          "usd_prim": "/Root/RLE_room/RLE_entrance_frame/RLE_entrance_door",
+          "runner_body": "entrance_door",
+          "ue": {
+            "anchor_m": [
+              -2.4965444306524036,
+              -4.869713433533907,
+              0.0
+            ],
+            "bounds_m": [
+              [
+                -2.502739230790877,
+                -4.941564138978721,
+                0.00800000011920929
+              ],
+              [
+                -1.5900497559697864,
+                -4.756862734407187,
+                2.107999725341797
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.4965444306524036,
+                -4.869713433533907,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "usd_raw": {
+            "anchor_m": [
+              -2.496544374850287,
+              -4.86971332468733,
+              0.0
+            ],
+            "bounds_m": [
+              [
+                -2.5027391749887604,
+                -4.941564027312098,
+                0.00800000037997961
+              ],
+              [
+                -1.590049697783484,
+                -4.756862629297076,
+                2.107999563217163
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.496544374850287,
+                -4.86971332468733,
+                0.0,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.45399998603761205,
+                -0.05249999718740586,
+                0.0,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "usd_inspection": {
+            "anchor_m": [
+              -2.496544374850287,
+              -4.86971332468733,
+              0.0
+            ],
+            "bounds_m": [
+              [
+                -2.5027391749887604,
+                -4.941564027312098,
+                0.00800000037997961
+              ],
+              [
+                -1.590049697783484,
+                -4.756862629297076,
+                2.107999563217163
+              ]
+            ],
+            "world_matrix_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -2.496544374850287,
+                -4.86971332468733,
+                0.0,
+                1.0
+              ]
+            ],
+            "local_to_parent_usd_row_major": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.45399998603761205,
+                -0.05249999718740586,
+                0.0,
+                1.0
+              ]
+            ],
+            "world_scale_determinant": 1.0
+          },
+          "runner_visual_geoms": [
+            {
+              "geom": "usd_visual_149",
+              "web_object_id": "geom:usd_visual_149",
+              "body": "entrance_door",
+              "world_m": [
+                3.023081490306855,
+                -0.9151593666245251,
+                1.085270487989617
+              ],
+              "world_rotation": [
+                [
+                  -0.9902961751512376,
+                  -0.1389729145649684,
+                  -0.00012040826690683224
+                ],
+                [
+                  0.1389729667202732,
+                  -0.9902957950487195,
+                  -0.0008676576479105845
+                ],
+                [
+                  1.3411117677792421e-06,
+                  -0.0008759715441362585,
+                  0.9999996163359558
+                ]
+              ],
+              "local_m": [
+                -0.27045620855044933,
+                -4.881225457475316,
+                1.085270487989617
+              ],
+              "local_quat_wxyz": [
+                0.7070352621883381,
+                -0.00030919724202853435,
+                -0.0003102081373864673,
+                0.7071781573198134
+              ],
+              "local_aabb_center_m": [
+                -0.0013294083882412367,
+                0.0033466689287532103,
+                -0.027269693928921757
+              ],
+              "aabb_half_m": [
+                0.025297029997175202,
+                0.45670583807219933,
+                1.050391402698466
+              ],
+              "aabb_full_m": [
+                0.050594059994350404,
+                0.9134116761443987,
+                2.100782805396932
+              ],
+              "world_aabb_m": [
+                [
+                  2.935288416237425,
+                  -1.3753355043201632,
+                  0.0072067762080725295
+                ],
+                [
+                  3.1125839547834078,
+                  -0.46193379540242235,
+                  2.108788966098851
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.02662643838541644,
+                0.46005250700095257,
+                1.0776610966273878
+              ],
+              "collision_enabled": false
+            },
+            {
+              "geom": "usd_visual_150",
+              "web_object_id": "geom:usd_visual_150",
+              "body": "entrance_door",
+              "world_m": [
+                3.0724468337627195,
+                -0.5638203795070478,
+                1.0192418989102514
+              ],
+              "world_rotation": [
+                [
+                  -0.004078242992479109,
+                  -0.13911289523004117,
+                  0.9902681305155773
+                ],
+                [
+                  -0.02901622401181829,
+                  -0.989842931509336,
+                  -0.13917266141418205
+                ],
+                [
+                  0.9995706211560026,
+                  -0.02930142183796145,
+                  2.8906815546791975e-07
+                ]
+              ],
+              "local_m": [
+                0.08433389962486638,
+                -4.881213449218458,
+                1.0192418989102514
+              ],
+              "local_quat_wxyz": [
+                0.4926201448489319,
+                0.4926202208293694,
+                -0.507272287332895,
+                0.5072726460426351
+              ],
+              "local_aabb_center_m": [
+                -0.00018354993707975047,
+                0.018059440020896492,
+                -1.508533775673726e-08
+              ],
+              "aabb_half_m": [
+                0.018987970429187366,
+                0.06918075264914074,
+                0.09235072135924079
+              ],
+              "aabb_full_m": [
+                0.03797594085837473,
+                0.13836150529828148,
+                0.18470144271848157
+              ],
+              "world_aabb_m": [
+                [
+                  2.968781917853155,
+                  -0.6635727944180266,
+                  0.99752232200693
+                ],
+                [
+                  3.1710886149426347,
+                  -0.49980932664835487,
+                  1.039536199023905
+                ]
+              ],
+              "type": "mjGEOM_MESH",
+              "size_raw": [
+                0.019171520366267115,
+                0.08724019267003723,
+                0.09235073644457854
+              ],
+              "collision_enabled": false
+            }
+          ],
+          "runner_visual_anchor_m": null,
+          "runner_collision": null,
+          "runner_anchor_m": [
+            -1.773,
+            0.032,
+            0.0
+          ],
+          "web_object_ids": [
+            "geom:usd_visual_149",
+            "geom:usd_visual_150",
+            "body:entrance_door"
+          ],
+          "ue_to_raw_m": 1.2231702077746151e-07,
+          "ue_to_inspection_m": 1.2231702077746151e-07,
+          "ue_to_runner_m": 4.954827053249677,
+          "status": "review",
+          "first_deviation": "USD → runner",
+          "source_to_review": "src/mm_benchmark/simulation/scenes/usd_visual_model.py"
+        },
+        {
+          "id": "robot-base",
+          "anchor": "native robot base frame",
+          "ue_actor": null,
+          "usd_prim": null,
+          "runner_body": "robot0_base_link",
+          "web_object_ids": [
+            "body:robot0_base_link"
+          ],
+          "runner_anchor_m": [
+            1.85,
+            1.8,
+            -5.208890246174991e-05
+          ],
+          "status": "benchmark-only",
+          "first_deviation": "无对应 UE/原始 USD 锚点"
+        }
+      ],
+      "probe": {
+        "geom": "drawer_handle",
+        "status": "contact",
+        "probe_radius_m": 0.01,
+        "approach_axis": [
+          -0.9999999999932537,
+          -0.0,
+          3.673205103305044e-06
+        ],
+        "first_probe_center_m": [
+          2.451999989996592,
+          4.8784,
+          0.4585646296785246
+        ],
+        "first_contact_world_m": [
+          2.4419999949978237,
+          4.8784,
+          0.45856466641055726
+        ],
+        "distance_m": -1.0002328108132952e-08,
+        "bracket_m": [
+          0.15999999999767164,
+          0.16000000000203723
+        ],
+        "method": "MuJoCo narrowphase using an isolated copy of the compiled primitive at the runner world pose"
+      },
+      "stage_sha256": "cb7f996a90ee4327c67c882ba2e1f61b02ac811d826408bdb505d29188a0ddf9",
+      "backend": "native"
+    },
+    "fixes": [
+      {
+        "object": "floor",
+        "stage": "UE USD → runner",
+        "result": "地板和外围墙体使用已保存结构边界",
+        "file": "configs/ue5_registration/bedroom.json"
+      },
+      {
+        "object": "drawer-handle",
+        "stage": "UE USD → runner",
+        "result": "抽屉和握杆在定稿局部坐标重建",
+        "file": "configs/ue5_registration/bedroom.json"
+      }
+    ]
+  },
+  "capture_camera": {
+    "ue5": {
+      "top": {
+        "eye_ue_cm": [
+          -62.0,
+          240.0,
+          526.0
+        ],
+        "target_ue_cm": [
+          -62,
+          240,
+          0
+        ],
+        "rotation_ue_deg": {
+          "pitch": -90.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "file": "ue-top.png",
+        "sha256": "d4c10e24abf8e39408840f771795a47c72360daec420f4595a086ddc00a015a0",
+        "roof_hidden": true
+      },
+      "overview": {
+        "eye_ue_cm": [
+          -278.0,
+          424.0,
+          220.0
+        ],
+        "target_ue_cm": [
+          -25,
+          229,
+          94
+        ],
+        "rotation_ue_deg": {
+          "pitch": -21.527031268183823,
+          "yaw": -37.62327399305471,
+          "roll": -1.0694238379719056e-07
+        },
+        "position_m_usd": [
+          -2.7800000000000002,
+          -4.24,
+          2.2
+        ],
+        "target_m_usd": [
+          -0.25,
+          -2.29,
+          0.9400000000000001
+        ],
+        "file": "ue-overview.png",
+        "sha256": "821dc6189fa36afd30c996e8bd123724c5e72af5e83bb20ae829ae751dc7d92f",
+        "source": "previous capture of the same saved UE5 Level",
+        "roof_hidden": false
+      },
+      "task": {
+        "eye_ue_cm": [
+          158.0,
+          116.0,
+          107.0
+        ],
+        "target_ue_cm": [
+          91,
+          29,
+          48
+        ],
+        "rotation_ue_deg": {
+          "pitch": -28.24900247712258,
+          "yaw": -127.6004053401129,
+          "roll": -4.678327115951157e-07
+        },
+        "position_m_usd": [
+          1.58,
+          -1.16,
+          1.07
+        ],
+        "target_m_usd": [
+          0.91,
+          -0.29,
+          0.48
+        ],
+        "file": "ue-task.png",
+        "sha256": "185cc8bc5a2801704b978db5a5db5e4430da1f08de934039e03b526c5dd2a4c8",
+        "source": "previous capture of the same saved UE5 Level",
+        "roof_hidden": false
+      }
+    },
+    "usd": {},
+    "runner": {
+      "overview": {
+        "pos": [
+          -2.7799999713897705,
+          -4.239999771118164,
+          2.200000047683716
+        ],
+        "forward": [
+          0.7367925047874451,
+          0.5678835511207581,
+          -0.36694014072418213
+        ],
+        "up": [
+          0.2906319200992584,
+          0.2240048348903656,
+          0.9302445650100708
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_overview",
+        "roof_hidden": false
+      },
+      "top": {
+        "pos": [
+          -0.6200000047683716,
+          -2.4000000953674316,
+          5.260000228881836
+        ],
+        "forward": [
+          -0.0,
+          0.0,
+          -1.0
+        ],
+        "up": [
+          1.0,
+          2.220446049250313e-16,
+          0.0
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_top",
+        "roof_hidden": true
+      },
+      "task": {
+        "pos": [
+          1.5800000429153442,
+          -1.159999966621399,
+          1.0700000524520874
+        ],
+        "forward": [
+          -0.5374811887741089,
+          0.6979233622550964,
+          -0.4733043313026428
+        ],
+        "up": [
+          -0.28878700733184814,
+          0.3749920725822449,
+          0.8808989524841309
+        ],
+        "horizontal_fov_deg": 90.0,
+        "vertical_fov_deg": 58.71550708558255,
+        "size_px": [
+          1280,
+          720
+        ],
+        "source": "inspection_task",
+        "roof_hidden": false
+      }
+    },
+    "web": {
+      "overview": {
+        "pos": [
+          -2.7799999713897705,
+          -4.239999771118164,
+          2.200000047683716
+        ],
+        "forward": [
+          0.7367925086117068,
+          0.5678835540683115,
+          -0.36694014262875535
+        ],
+        "up": [
+          0.2906319200992584,
+          0.2240048348903656,
+          0.9302445650100708
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": false,
+        "version": "c0ae779f6986ebe0f7d06b32"
+      },
+      "top": {
+        "pos": [
+          -0.6200000047683716,
+          -2.4000000953674316,
+          5.260000228881836
+        ],
+        "forward": [
+          0,
+          0,
+          -1
+        ],
+        "up": [
+          1,
+          2.220446049250313e-16,
+          0
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": true,
+        "version": "c0ae779f6986ebe0f7d06b32"
+      },
+      "task": {
+        "pos": [
+          1.5800000429153442,
+          -1.159999966621399,
+          1.0700000524520874
+        ],
+        "forward": [
+          -0.5374811785895581,
+          0.6979233490303809,
+          -0.4733043223341581
+        ],
+        "up": [
+          -0.28878700733184814,
+          0.3749920725822449,
+          0.8808989524841309
+        ],
+        "vertical_fov_deg": 58.71550708558255,
+        "aspect": 1.7777777777777777,
+        "roof_hidden": false,
+        "version": "c0ae779f6986ebe0f7d06b32"
+      }
+    }
+  },
+  "comparison_reference_pose": {
+    "entrance_hinge": 0
+  }
+}
