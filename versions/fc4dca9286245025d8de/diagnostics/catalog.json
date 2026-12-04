@@ -1,9 +1,0 @@
-{
-  "visibility": "public-numeric",
-  "scenes": {
-    "bedroom": "bedroom/report.json",
-    "kitchen": "kitchen/report.json",
-    "logistics": "logistics/report.json",
-    "supermarket": "supermarket/report.json"
-  }
-}
